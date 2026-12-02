@@ -98,6 +98,8 @@ def _usage():
 # Players ruled out for the upcoming game (injury report / inactives), by display name.
 # Set NFL_OUT="Name One,Name Two" so the next man up takes the slot instead of guessing.
 OUT = {x.strip() for x in os.environ.get("NFL_OUT", "").split(",") if x.strip()}
+# Players returning to their lead role (back from injury), by display name: slotted ahead of recent volume.
+FIRST = {x.strip() for x in os.environ.get("NFL_FIRST", "").split(",") if x.strip()}
 
 
 def reslot(rows, i, recent, role, n, usage):
@@ -116,7 +118,8 @@ def reslot(rows, i, recent, role, n, usage):
         return
     pg = _usage()
     vol = pg[pg.game_id.isin(recent.game_id) & pg.player_id.isin(list(latest))].groupby("player_id")[usage].sum()
-    order = sorted(latest, key=lambda p: -float(vol.get(p, 0) or 0))[:n]
+    order = sorted(latest, key=lambda p: (latest[p].get("player_display_name") not in FIRST,
+                                          -float(vol.get(p, 0) or 0)))[:n]
     for k in slots:
         for x in [c for c in rows.columns if c.startswith(f"off_{role}{k}_")]:
             rows.loc[i, x] = np.nan
