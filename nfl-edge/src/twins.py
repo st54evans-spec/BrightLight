@@ -77,6 +77,12 @@ def upcoming_cell(c, gid):
         recent = played[(played.offense == r.offense) & (played.gd < r.gd)].sort_values("gd").tail(RECENT_GAMES)
         for role, n, usage in USAGE_ROLES:
             reslot(rows, i, recent, role, n, usage)
+        if QBS:
+            own = played[(played.offense == r.offense) & (played.gd < r.gd) & (played.season == r.season)
+                         & played.off_QB1_player_display_name.isin(QBS)].sort_values("gd").tail(1)
+            if len(own):
+                qc = [x for x in c.columns if x.startswith("off_QB1_")]
+                rows.loc[i, qc] = own.iloc[0][qc].values
     return rows
 
 
@@ -100,6 +106,11 @@ def _usage():
 OUT = {x.strip() for x in os.environ.get("NFL_OUT", "").split(",") if x.strip()}
 # Players returning to their lead role (back from injury), by display name: slotted ahead of recent volume.
 FIRST = {x.strip() for x in os.environ.get("NFL_FIRST", "").split(",") if x.strip()}
+
+
+# Today's starting quarterback when he did not start the team's last game (back from injury, or a change),
+# by display name: his own most recent start for this team this season supplies the QB1 fields.
+QBS = {x.strip() for x in os.environ.get("NFL_QB", "").split(",") if x.strip()}
 
 
 def reslot(rows, i, recent, role, n, usage):

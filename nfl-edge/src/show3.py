@@ -31,11 +31,11 @@ def roles(gid,t):
     xa=x[(x.passer_player_name==qb)&(x.pass_attempt==1)&(x.sack==0)]
     att=len(xa); ptd=int(xa.pass_touchdown.sum())
     r=x[x.rush_attempt==1].groupby('rusher_player_name').rushing_yards.agg(['sum','count']); qr=r.loc[qb,'sum'] if qb in r.index else 0
-    rb=r.drop(qb,errors='ignore').sort_values('count')
+    rb=r.drop([qb] if qb is not None else [],errors='ignore').sort_values('count')
     rb1=rb.index[-1] if len(rb) else None; rb2=rb.index[-2] if len(rb)>1 else None
     c=x.groupby('receiver_player_name').agg(y=('receiving_yards','sum'),n=('complete_pass','sum')).sort_values('y')
     rbrec=c.y.get(rb1,0); rb2rec=c.y.get(rb2,0)
-    c2=c.drop([rb1,rb2],errors='ignore')
+    c2=c.drop([x for x in (rb1,rb2) if x is not None],errors='ignore')
     tdg=g[(g.touchdown==1)&g.td_player_name.notna()&g.td_team.notna()].sort_values('game_seconds_remaining',ascending=False)
     tds=tdg[tdg.td_team==t].td_player_name.tolist()
     first=tdg.td_player_name.iloc[0] if len(tdg) else None; firstteam=tdg.td_team.iloc[0] if len(tdg) else None
@@ -53,7 +53,7 @@ for i,r in enumerate(d,1):
     f=lambda x:f"QB {x['qb']} {x['qp']:.0f} pass ({x['qatt']} att, {x['qtd']} TD), {x['qr']:.0f} rush · RB {x['rb']} {x['rc']} for {x['rr']:.0f}, {x['rbrec']:.0f} rec · RB2 {x['rb2']} {x['rb2c']} for {x['rb2r']:.0f}, {x['rb2rec']:.0f} rec · WR1 {x['wr1']} {x['wr1n']:.0f}/{x['wr1y']:.0f} on {x['wr1t']:.0f} tgt, WR2 {x['wr2']} {x['wr2n']:.0f}/{x['wr2y']:.0f}, WR3 {x['wr3']} {x['wr3n']:.0f}/{x['wr3y']:.0f} · TE {x['te1']} {x['te1n']:.0f}/{x['te1y']:.0f} on {x['te1t']:.0f} tgt · team rush {x['rush']:.0f} · TD: {', '.join(x['tds']) or '-'}"
     print(f"{i}. {r['game_id']} wk{ra['wk']} {ra['roof']} {ra['temp']}F wind {ra['wind']}: {r['away_role']}(as {A}) {int(r['pts_a'])}-{int(r['pts_h'])} {r['home_role']}(as {H}) | {A} side {r['n_a']} ({r['pct_a']:.0%}), {H} side {r['n_h']} ({r['pct_h']:.0%}) | first TD {ra['first']} ({ra['firstteam']})")
     print(f"   {A}: {f(ra)}\n   {H}: {f(rh)}")
-    rows.append(dict(gid=r['game_id'],ar=r['away_role'],hr=r['home_role'],pa=r['pts_a'],ph=r['pts_h'],**{'a_'+k:v for k,v in ra.items()},**{'h_'+k:v for k,v in rh.items()}))
+    rows.append(dict(gid=r['game_id'],ar=r['away_role'],hr=r['home_role'],pa=r['pts_a'],ph=r['pts_h'],pct_a=r['pct_a'],pct_h=r['pct_h'],**{'a_'+k:v for k,v in ra.items()},**{'h_'+k:v for k,v in rh.items()}))
     for s in 'ah':
         for n,v,pv,note in r['miss_'+s]: mc[(s,n,i<=10)]+=1; notes[(s,n)].append((v,pv,note))
 pd.DataFrame(rows).to_pickle(f'{S}/rows25_{gid}.pkl')
