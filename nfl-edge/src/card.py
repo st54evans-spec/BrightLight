@@ -5,7 +5,7 @@
 import os, sys, json, re
 import numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import twins
+import twins, topout
 S = os.environ["S"]; PROPS = json.load(open(os.environ.get("PROPS", f"{S}/props13.json")))
 norm = lambda s: re.sub(r"[^a-z ]", "", re.sub(r"\b(jr|sr|ii|iii|iv)\b\.?", "", str(s).lower())).strip()
 PN = {norm(k): v for k, v in PROPS.items()}
@@ -110,10 +110,18 @@ def game(gid):
     cell = twins.upcoming_cell(C, gid); out = []
     for t, p, deff in ((A, "a_", H), (H, "h_", A)):
         c = cell[cell.offense == t].iloc[0]
+        topout_now = twins.top_out_roles(t, g.season, g.week)
+        for pos, (nm, u, y) in topout_now.items():
+            print("\n".join(topout.banner(t, pos, nm, u, y, int(g.season))))
         for role, col in (("QB", "off_QB1"), ("RB1", "off_RB1"), ("WR1", "off_WR1"), ("WR2", "off_WR2"), ("WR3", "off_WR3"), ("TE1", "off_TE1")):
             nm = c.get(col + "_player_display_name")
             if role == "QB": nm = g.away_qb_name if t == A else g.home_qb_name
-            if isinstance(nm, str): player_block(d, p, t, deff, role, nm, out)
+            if isinstance(nm, str):
+                if role == "QB" and set(topout_now) & {"WR", "TE"}:
+                    print(f"  ({t} passing floor: use one rung lower than shown, top {' and '.join(x for x in ('WR', 'TE') if x in topout_now)} out)")
+                if role[:2] in topout_now and role in ("RB1", "TE1", "WR2"):
+                    print(f"  ({nm} is the next man for {topout_now[role[:2]][0]}: no floor leg off this line)")
+                player_block(d, p, t, deff, role, nm, out)
         x = d[d[p + "rc"] >= 15]
         print(f"     {t} lead back with 15+ carries in the matches: {len(x)} games, rushing {[int(v) for v in x[p+'rr']]}")
     pd.DataFrame(out).assign(gid=gid).to_pickle(f"{S}/legs_{gid}.pkl")

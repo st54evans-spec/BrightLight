@@ -113,9 +113,33 @@ FIRST = {x.strip() for x in os.environ.get("NFL_FIRST", "").split(",") if x.stri
 QBS = {x.strip() for x in os.environ.get("NFL_QB", "").split(",") if x.strip()}
 
 
+_TOPNOW = {}
+
+
+def top_out_roles(team, season, week=None):
+    """Spots (WR / TE / RB) where this team's top guy, by the topout.py definition, is in NFL_OUT.
+    Returns {position: (name, usual usage a game, usual yards a game)}."""
+    if not OUT:
+        return {}
+    key = (team, int(season), week)
+    if key not in _TOPNOW:
+        import topout
+        if "data" not in _TOPNOW:
+            _TOPNOW["data"] = topout.load()
+        p, g = _TOPNOW["data"]
+        _TOPNOW[key] = {pos: v for pos, v in topout.top_now(team, int(season), p, g, week).items() if v[0] in OUT}
+    return _TOPNOW[key]
+
+
 def reslot(rows, i, recent, role, n, usage):
     if recent.empty:
         return
+    # Top wide receiver out (person, 2026-12-08: the top stats do not shift to the next player): nobody is
+    # promoted into his slot. WR1 stays empty and the others keep the slot below, so the next man is matched
+    # and read as a second receiver. A lone tight end or lead-back slot still holds whoever plays it, on his
+    # own grades; card.py marks him as the next man.
+    r0 = rows.loc[i]
+    shift = 1 if role == "WR" and "WR" in top_out_roles(r0.offense, r0.season, r0.get("week")) else 0
     slots = sorted({int(x[len(f"off_{role}"):].split("_")[0]) for x in recent.columns
                     if x.startswith(f"off_{role}") and x.endswith("_player_id")})
     latest = {}                                   # player -> his slot fields from his most recent game
@@ -130,11 +154,11 @@ def reslot(rows, i, recent, role, n, usage):
     pg = _usage()
     vol = pg[pg.game_id.isin(recent.game_id) & pg.player_id.isin(list(latest))].groupby("player_id")[usage].sum()
     order = sorted(latest, key=lambda p: (latest[p].get("player_display_name") not in FIRST,
-                                          -float(vol.get(p, 0) or 0)))[:n]
+                                          -float(vol.get(p, 0) or 0)))[:n - shift]
     for k in slots:
         for x in [c for c in rows.columns if c.startswith(f"off_{role}{k}_")]:
             rows.loc[i, x] = np.nan
-    for k, pid in enumerate(order, 1):
+    for k, pid in enumerate(order, 1 + shift):
         for f, v in latest[pid].items():
             col = f"off_{role}{k}_{f}"
             if col in rows.columns:

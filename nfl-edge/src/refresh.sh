@@ -10,4 +10,5 @@ date; python3 src/matchups.py 2>&1 | tail -5 || exit 1
 date; python3 src/possession.py 2>&1 | tail -3
 date; python3 src/team_context.py 2>&1 | tail -3
 date; python3 src/trait_match.py build 2>&1 | tail -8
+date; if [ -f data/processed/top_out_games.parquet ]; then python3 src/topout.py build current 2>&1 | tail -2; else python3 src/topout.py build 2>&1 | tail -3; fi
 date; echo REFRESH_DONE
