@@ -80,9 +80,10 @@ jobs:
           if [ ! -f data/profiles/background.csv ]; then cp seed/background.csv data/profiles/; fi
 
       - name: First-time build (no cached data)
-        if: hashFiles('nfl-edge/data/processed/player_games.parquet') == ''
+        if: hashFiles('nfl-edge/data/processed/madden_ratings.parquet') == ''
         run: |
           python3 src/fetch_data.py
+          python3 src/fetch_all.py | tail -3
           python3 src/madden.py || echo "madden build failed"
 
       - name: Refresh games, grades, matchups, trait match
@@ -116,7 +117,7 @@ jobs:
             python3 src/profiles.py changes $SEASON $GRADE_WEEK
           fi
 
-      - name: High school backgrounds (Pro Football Reference)
+      - name: High school backgrounds (Wikipedia)
         if: env.HS_MAX != '0'
         continue-on-error: true
         run: python3 src/free_pulls.py hs $SEASON $HS_MAX

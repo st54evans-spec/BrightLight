@@ -3,13 +3,13 @@
 
   python3 src/free_pulls.py espn              scoreboard (this week), injuries, every team's roster
   python3 src/free_pulls.py weather           kickoff forecast for every unplayed outdoor game on the scoreboard
-  python3 src/free_pulls.py hs SEASON [MAX]   high school / background pages from Pro Football Reference
+  python3 src/free_pulls.py hs SEASON [MAX]   high school, birthplace, college from Wikipedia infoboxes
                                               for players still missing (background.py queue order)
 
 Output goes to data/live/ (json as pulled plus flat csv) and data/profiles/background.csv.
 FanDuel lines are not here: FanDuel blocks plain requests, so lines stay a Firecrawl pull.
 """
-import json, os, subprocess, sys, time, urllib.parse, urllib.request
+import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 import pandas as pd
 
@@ -139,40 +139,110 @@ def weather():
     print("weather", len(out), "games")
 
 
-# ---------------------------------------------------------------- high school (Pro Football Reference)
+# ---------------------------------------------------------------- high school (Wikipedia)
+# Pro Football Reference refuses GitHub runners (403), so the job reads each player's Wikipedia
+# infobox instead: high school, birthplace, college. A page counts only if its birth date or
+# college matches nflverse's players.csv.
+WIKI = "https://en.wikipedia.org/w/api.php"
+WUA = {"User-Agent": "nfl-edge-research/1.0 (GitHub Actions data job)"}
+STATES = {"Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR", "California": "CA", "Colorado": "CO",
+          "Connecticut": "CT", "Delaware": "DE", "Florida": "FL", "Georgia": "GA", "Hawaii": "HI", "Idaho": "ID",
+          "Illinois": "IL", "Indiana": "IN", "Iowa": "IA", "Kansas": "KS", "Kentucky": "KY", "Louisiana": "LA",
+          "Maine": "ME", "Maryland": "MD", "Massachusetts": "MA", "Michigan": "MI", "Minnesota": "MN",
+          "Mississippi": "MS", "Missouri": "MO", "Montana": "MT", "Nebraska": "NE", "Nevada": "NV",
+          "New Hampshire": "NH", "New Jersey": "NJ", "New Mexico": "NM", "New York": "NY", "North Carolina": "NC",
+          "North Dakota": "ND", "Ohio": "OH", "Oklahoma": "OK", "Oregon": "OR", "Pennsylvania": "PA",
+          "Rhode Island": "RI", "South Carolina": "SC", "South Dakota": "SD", "Tennessee": "TN", "Texas": "TX",
+          "Utah": "UT", "Vermont": "VT", "Virginia": "VA", "Washington": "WA", "West Virginia": "WV",
+          "Wisconsin": "WI", "Wyoming": "WY", "District of Columbia": "DC", "Washington, D.C.": "DC"}
+
+
+def wget(params):
+    q = urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
+    for i in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"{WIKI}?{q}", headers=WUA), timeout=30) as r:
+                return json.loads(r.read())
+        except Exception:
+            time.sleep(5 * (i + 1))
+    return {}
+
+
+def clean(v):
+    v = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<!--.*?-->", "", v or "", flags=re.S)
+    v = re.sub(r"\{\{(?:flagicon|small|nowrap)\|?([^{}]*)\}\}", r"\1", v)
+    v = re.sub(r"\{\{[^{}]*\}\}", "", v)
+    v = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", v)
+    v = re.sub(r"<br ?/?>", "; ", v)
+    v = re.sub(r"'{2,}|<[^>]+>", "", v)
+    return re.sub(r"\s+", " ", v).strip(" ;,")
+
+
+def field(text, name):
+    m = re.search(r"\n\s*\|\s*" + name + r"\s*=(.*?)(?=\n\s*\||\n\}\})", text, re.S)
+    return m.group(1).strip() if m else ""
+
+
+def state_of(text):
+    hits = [(text.rfind(n), a) for n, a in STATES.items() if n in text]
+    hits += [(m.start(), m.group(1)) for m in re.finditer(r"\b([A-Z]{2})\b", text) if m.group(1) in STATES.values()]
+    return max(hits)[1] if hits else None
+
+
+def wiki_player(name, birth, college, pos):
+    side = "quarterback" if pos == "QB" else "American football"
+    found = wget({"action": "query", "list": "search", "srsearch": f'"{name}" {side} NFL', "srlimit": 4})
+    for hit in found.get("query", {}).get("search", []):
+        pg = wget({"action": "parse", "page": hit["title"], "prop": "wikitext", "section": 0, "redirects": 1})
+        t = pg.get("parse", {}).get("wikitext", "")
+        if not re.search(r"\{\{\s*Infobox (NFL|gridiron|American football)", t, re.I):
+            continue
+        bd = re.search(r"(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})", field(t, "birth_date"))
+        b_ok = bool(bd and birth and f"{int(bd.group(1)):04d}-{int(bd.group(2)):02d}-{int(bd.group(3)):02d}" == birth[:10])
+        col = clean(field(t, "college"))
+        c_ok = bool(college and college != "nan" and col and college.split()[0].lower() in col.lower())
+        if not (b_ok or c_ok):
+            continue
+        hs_raw = clean(field(t, "high_school"))
+        bp = clean(field(t, "birth_place"))
+        return {"high_school": hs_raw or None, "hs_state": state_of(hs_raw) if hs_raw else None,
+                "hs_count": len([x for x in hs_raw.split(";") if x.strip()]) or None,
+                "birthplace": bp or None, "birth_state": state_of(bp) if bp else None,
+                "birth_country": "USA" if bp and state_of(bp) else None,
+                "colleges": col or None, "wiki_title": hit["title"], "wiki_match": "birth date" if b_ok else "college"}
+    return None
+
+
 def hs(season, limit=600):
-    from markdownify import markdownify
-    sys.path.insert(0, os.path.join(ROOT, "src"))
     q = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "src", "background.py"), "queue", str(season)],
-                       capture_output=True, text=True, check=True).stdout.split()
-    q = q[:limit]
+                       capture_output=True, text=True, check=True).stdout.split()[:limit]
+    pl = pd.read_csv(os.path.join(ROOT, "data", "raw", "prof", "players.csv"), low_memory=False)
+    pl = pl[pl.pfr_id.isin(q)].drop_duplicates("pfr_id").set_index("pfr_id")
     print("high school queue:", len(q), "this run")
-    tmp = os.path.join(LIVE, "pfr_pages.jsonl")
-    os.makedirs(LIVE, exist_ok=True)
-    done = blocked = 0
-    with open(tmp, "w") as f:
-        for pid in q:
-            url = f"https://www.pro-football-reference.com/players/{pid[0]}/{pid}.htm"
-            try:
-                html = get(url, as_json=False, tries=2)
-            except urllib.error.HTTPError as e:
-                if e.code == 403 or e.code == 429:
-                    blocked += 1
-                    if blocked >= 3:
-                        print("PFR is refusing this runner; stopping"); break
-                continue
-            except Exception:
-                continue
-            html = html.replace("<!--", "").replace("-->", "")   # PFR hides some tables in comments
-            a, b = html.find('id="meta"'), html.find('id="all_transactions"')
-            body = html[a - 200 if a > 0 else 0: (b + 20000) if b > 0 else len(html)]
-            md = markdownify(body, heading_style="ATX").replace("https://www.pro-football-reference.com", "")
-            f.write(json.dumps({"url": url, "status": "completed", "content": md}) + "\n")
-            done += 1
-            time.sleep(3.5)   # PFR allows about 20 requests a minute
-    print("fetched", done)
-    if done:
-        subprocess.run([sys.executable, "-I", os.path.join(ROOT, "src", "background.py"), "parse", tmp], check=True)
+    rows, miss = [], 0
+    for pid in q:
+        if pid not in pl.index:
+            continue
+        p = pl.loc[pid]
+        r = wiki_player(str(p.display_name), str(p.get("birth_date") or ""), str(p.get("college_name") or ""), p.position)
+        if r is None:
+            miss += 1
+            continue
+        r.update({"pfr_id": pid, "gsis_id": p.gsis_id})
+        rows.append(r)
+        time.sleep(0.5)
+    print(f"wikipedia: {len(rows)} matched, {miss} not found")
+    if not rows:
+        return
+    new = pd.DataFrame(rows)
+    new["hs_same_state_as_birth"] = (new.hs_state == new.birth_state).map({True: "yes", False: "no"})
+    new["source"] = "wikipedia"
+    out = os.path.join(ROOT, "data", "profiles", "background.csv")
+    if os.path.exists(out):
+        old = pd.read_csv(out)
+        new = pd.concat([old[~old.pfr_id.isin(new.pfr_id)], new], ignore_index=True)
+    new.to_csv(out, index=False)
+    print(f"background.csv now {len(new)} players; with high school {new.high_school.notna().sum()}")
 
 
 if __name__ == "__main__":
