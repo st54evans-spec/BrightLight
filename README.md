@@ -1,4 +1,4 @@
-Output of the NFL data pulls job (.github/workflows/nfl-data.yml). Last run: 2026-12-19 22:20 UTC.
+Output of the NFL data pulls job (.github/workflows/nfl-data.yml). Last run: 2026-12-19 23:26 UTC.
 - data/live: ESPN scoreboard, injuries, rosters, kickoff weather
 - data/profiles: weekly player profiles, changes, grades, background.csv (high school)
 - results/profiles: check and grade reports

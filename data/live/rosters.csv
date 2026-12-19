@@ -2,6 +2,7 @@ team,group,player,espn_id,pos,jersey,age,exp,college,birth_city,birth_state,stat
 ARI,offense,Joey Aguilar,5151948,QB,18,25.0,0.0,Tennessee,Antioch,CA,Active,
 ARI,offense,Tyler Allgeier,4373626,RB,22,26.0,5.0,BYU,Fontana,CA,Active,
 ARI,offense,Carson Beck,4430841,QB,19,24.0,0.0,Miami,Jacksonville,FL,Active,Questionable
+ARI,offense,Shawn Bowman,4366910,TE,44,26.0,1.0,Rutgers,Bear,DE,Active,
 ARI,offense,Jalen Brooks,4692835,WR,86,26.0,4.0,South Carolina,Harrisburg,NC,Active,Injured Reserve
 ARI,offense,Hayden Conner,4431214,G,58,24.0,2.0,Texas,Katy,TX,Active,
 ARI,offense,Phillip Dorsett II,2579604,WR,23,33.0,9.0,Miami,Fort Lauderdale,FL,Active,
@@ -72,7 +73,6 @@ ARI,injuredReserveOrOut,Xavier Weaver,4428811,WR,89,26.0,3.0,Colorado,Orlando,FL
 ARI,injuredReserveOrOut,Michael Wilson,4360761,WR,14,26.0,4.0,Stanford,Simi Valley,CA,Day-To-Day,Injured Reserve
 ARI,injuredReserveOrOut,Andrew Wingard,3918331,S,28,30.0,8.0,Wyoming,Arvada,CO,Day-To-Day,Injured Reserve
 ARI,practiceSquad,Ronnie Bell,4372063,WR,37,26.0,3.0,Michigan,Kansas City,MO,Practice Squad,
-ARI,practiceSquad,Shawn Bowman,4366910,TE,44,26.0,1.0,Rutgers,Bear,DE,Practice Squad,
 ARI,practiceSquad,Natrone Brooks,4689989,CB,,27.0,3.0,Southern Miss,Starkville,MS,Practice Squad,
 ARI,practiceSquad,Kingsley Eguakun,4567410,C,64,25.0,2.0,Florida,Jacksonville,FL,Practice Squad,
 ARI,practiceSquad,Demontrey Jacobs,4250935,OT,67,28.0,3.0,South Florida,Gonzales,LA,Practice Squad,
@@ -95,6 +95,7 @@ ATL,offense,Jahan Dotson,4361409,WR,4,26.0,5.0,Penn State,Nazareth,PA,Active,
 ATL,offense,Khalil Herbert,4035886,RB,25,28.0,6.0,Virginia Tech,Fort Lauderdale,FL,Active,
 ATL,offense,Kyle Hinton,4682831,G,68,28.0,4.0,Washburn,Peoria,AZ,Active,
 ATL,offense,Austin Hooper,3043275,TE,81,32.0,11.0,Stanford,San Ramon,CA,Active,
+ATL,offense,Daniel Jones,3917792,QB,6,29.0,8.0,Duke,Charlotte,NC,Active,
 ATL,offense,Corey Levin,2973637,G,62,32.0,8.0,Chattanooga,Dacula,GA,Active,
 ATL,offense,Chris Lindstrom,3672833,G,63,29.0,8.0,Boston College,Dudley,MA,Active,
 ATL,offense,Drake London,4426502,WR,5,25.0,5.0,USC,Moorpark,CA,Active,
@@ -159,7 +160,6 @@ ATL,practiceSquad,Matthew Hayball,4571597,P,39,29.0,2.0,Vanderbilt,Adelaide,SA,P
 ATL,practiceSquad,Darnay Holmes,4242973,CB,30,28.0,7.0,UCLA,Pasadena,CA,Practice Squad,
 ATL,practiceSquad,Jared Ivey,4605478,LB,51,25.0,2.0,Ole Miss,Suwanee,GA,Practice Squad,
 ATL,practiceSquad,E.J. Jenkins,4248557,TE,,28.0,2.0,Georgia Tech,Fredericksburg,VA,Practice Squad,
-ATL,practiceSquad,Daniel Jones,3917792,QB,6,29.0,8.0,Duke,Charlotte,NC,Practice Squad,
 ATL,practiceSquad,Riley Mahlman,4431448,OT,76,23.0,0.0,Wisconsin,Lakeville,MN,Practice Squad,
 ATL,practiceSquad,Zacch Pickens,4426332,DT,93,26.0,3.0,South Carolina,Anderson,SC,Practice Squad,
 ATL,practiceSquad,Terell Smith,4360935,CB,,27.0,5.0,Minnesota,Snellville,GA,Practice Squad,
@@ -171,6 +171,7 @@ BAL,offense,Mark Andrews,3116365,TE,89,31.0,9.0,Oklahoma,Scottsdale,AZ,Active,
 BAL,offense,Rashod Bateman,4360939,WR,7,27.0,6.0,Minnesota,Tifton,GA,Active,
 BAL,offense,Jacoby Brissett,2578570,QB,11,34.0,11.0,NC State,West Palm Beach,FL,Active,
 BAL,offense,Josh Cuevas,4876132,TE,85,24.0,0.0,Alabama,Los Angeles,CA,Active,
+BAL,offense,Devin Duvernay,4039050,WR,,29.0,6.0,Texas,Sachse,TX,Active,
 BAL,offense,Chuma Edoga,3701582,OT,62,29.0,8.0,USC,Atlanta,GA,Active,
 BAL,offense,Joe Fagnano,4429582,QB,12,25.0,0.0,UConn,Williamsport,PA,Active,
 BAL,offense,Zay Flowers,4429615,WR,4,26.0,4.0,Boston College,Fort Lauderdale,FL,Active,
@@ -182,7 +183,6 @@ BAL,offense,Olaivavega Ioane,4832793,G,71,22.0,0.0,Penn State,Graham,WA,Active,
 BAL,offense,Emery Jones Jr.,4685736,OT,51,22.0,2.0,LSU,Baton Rouge,LA,Active,
 BAL,offense,Cam Jurgens,4361178,C,64,27.0,5.0,Nebraska,Beatrice,NE,Active,
 BAL,offense,Ja'Kobi Lane,4870847,WR,6,22.0,0.0,USC,Mesa,AZ,Active,
-BAL,offense,Gage Larvadain,4877203,WR,82,23.0,2.0,South Carolina,Donaldsonville,LA,Active,
 BAL,offense,Gerad Lichtenhan,4686768,OT,78,25.0,1.0,Oregon State,Davis,CA,Active,Out
 BAL,offense,Chris Moore,2576581,WR,17,33.0,10.0,Cincinnati,Tampa,FL,Active,
 BAL,offense,Ryan Neuzil,4036444,C,58,29.0,5.0,App State,Bradenton,FL,Active,
@@ -194,7 +194,6 @@ BAL,offense,John Simpson,4035479,G,74,29.0,7.0,Clemson,North Charleston,SC,Activ
 BAL,offense,Ronnie Stanley,2980153,OT,79,32.0,11.0,Notre Dame,Las Vegas,NV,Active,
 BAL,offense,Nick Vannett,2576399,TE,87,33.0,11.0,Ohio State,Westerville,OH,Active,
 BAL,offense,Carson Vinson,4769895,OT,76,25.0,2.0,Alabama A&M,Morrisville,NC,Active,
-BAL,offense,Devontez Walker,4696882,WR,81,25.0,3.0,North Carolina,Charlotte,NC,Active,Injured Reserve
 BAL,defense,Chidobe Awuzie,3052101,CB,3,31.0,10.0,Colorado,San Jose,CA,Active,
 BAL,defense,Teddye Buchanan,4698244,LB,40,24.0,2.0,California,San Francisco,CA,Active,
 BAL,defense,Ethan Burke,4908867,LB,97,23.0,0.0,Texas,Austin,TX,Active,
@@ -204,15 +203,18 @@ BAL,defense,Kyle Hamilton,4575517,S,14,25.0,5.0,Notre Dame,Atlanta,GA,Active,
 BAL,defense,Jaylinn Hawkins,3858276,S,21,29.0,7.0,California,Buena Park,CA,Active,
 BAL,defense,Jay Higgins IV,4565350,LB,49,24.0,2.0,Iowa,Indianapolis,IN,Active,
 BAL,defense,Marlon Humphrey,3126356,CB,44,30.0,10.0,Alabama,Hoover,AL,Active,
-BAL,defense,Adisa Isaac,4426372,LB,50,25.0,3.0,Penn State,Brooklyn,NY,Active,Questionable
+BAL,defense,Adisa Isaac,4426372,LB,50,25.0,3.0,Penn State,Brooklyn,NY,Active,
 BAL,defense,Keondre Jackson,4878287,S,39,23.0,2.0,Illinois State,Freeport,IL,Active,
 BAL,defense,John Jenkins,15846,DT,94,37.0,14.0,Georgia,Meriden,CT,Active,
+BAL,defense,Rayshawn Jenkins,2969961,S,36,32.0,10.0,Miami,St. Petersburg,FL,Active,
 BAL,defense,Travis Jones,4362139,DT,98,27.0,5.0,UConn,New Haven,CT,Active,
 BAL,defense,Nnamdi Madubuike,4035245,DT,92,29.0,7.0,Texas A&M,McKinney,TX,Active,
 BAL,defense,Keyon Martin,4694334,CB,38,25.0,2.0,Louisiana,Fort Lauderdale,FL,Active,Out
 BAL,defense,David Olajiga,5211114,DT,65,29.0,1.0,Central Missouri,London,,Active,
+BAL,defense,Amani Oruwariye,3116175,CB,25,30.0,6.0,Penn State,Tampa,FL,Active,
 BAL,defense,Aeneas Peebles,4565311,DT,90,25.0,2.0,Virginia Tech,Raleigh,NC,Active,
 BAL,defense,Chandler Rivers,4702918,CB,29,23.0,0.0,Duke,Beaumont,TX,Active,
+BAL,defense,Kaimon Rucker,4433904,LB,56,24.0,1.0,North Carolina,Hartwell,GA,Active,
 BAL,defense,Trenton Simpson,4430831,LB,32,25.0,4.0,Clemson,Charlotte,NC,Active,
 BAL,defense,Roquan Smith,3915189,LB,0,29.0,9.0,Georgia,Montezuma,GA,Active,
 BAL,defense,Malaki Starks,4685530,S,24,23.0,2.0,Georgia,Jefferson,GA,Active,
@@ -222,28 +224,24 @@ BAL,defense,Nate Wiggins,4601278,CB,2,23.0,3.0,Clemson,Atlanta,GA,Active,Out
 BAL,defense,Zion Young,4839501,LB,9,22.0,0.0,Missouri,Atlanta,GA,Active,
 BAL,specialTeam,Ryan Eckley,5084956,P,30,22.0,0.0,Michigan State,Lithia,FL,Active,
 BAL,specialTeam,Nick Moore,3915184,LS,46,34.0,5.0,Georgia,Snellville,GA,Active,
-BAL,specialTeam,Riley Patterson,4243371,PK,35,27.0,6.0,Memphis,Edwardsville,IL,Active,
 BAL,injuredReserveOrOut,Trey Hendrickson,3052743,LB,91,32.0,10.0,Florida Atlantic,Apopka,FL,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Tyler Huntley,4035671,QB,5,28.0,7.0,Utah,Dania,FL,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Lamar Jackson,3916387,QB,8,29.0,9.0,Louisville,Pompano Beach,FL,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Bilhal Kone,5083656,CB,31,24.0,2.0,Western Michigan,Apple Valley,MN,Day-To-Day,Injured Reserve
-BAL,injuredReserveOrOut,Tyler Loop,4697745,PK,33,25.0,2.0,Arizona,Lucas,TX,Day-To-Day,
+BAL,injuredReserveOrOut,Tyler Loop,4697745,PK,33,25.0,2.0,Arizona,Lucas,TX,Day-To-Day,Active
 BAL,injuredReserveOrOut,Danny Pinter,3915470,C,63,30.0,6.0,Ball State,South Bend,IN,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Jahquez Robinson,4433887,S,41,25.0,0.0,Auburn,Jacksonville,FL,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Tavius Robinson,4690179,LB,95,27.0,4.0,Ole Miss,Guelph,ON,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Durham Smythe,3052897,TE,80,31.0,9.0,Notre Dame,Belton,TX,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Skylar Thompson,4036419,QB,11,29.0,5.0,Kansas State,Independence,MO,Day-To-Day,Injured Reserve
+BAL,injuredReserveOrOut,Devontez Walker,4696882,WR,81,25.0,3.0,North Carolina,Charlotte,NC,Day-To-Day,Injured Reserve
 BAL,practiceSquad,AJ Arcuri,4046707,OT,,29.0,2.0,Michigan State,Powell,OH,Practice Squad,
 BAL,practiceSquad,Rayshaun Benny,4432661,DT,99,24.0,0.0,Michigan,Detroit,MI,Practice Squad,
-BAL,practiceSquad,Devin Duvernay,4039050,WR,,29.0,6.0,Texas,Sachse,TX,Practice Squad,
-BAL,practiceSquad,Rayshawn Jenkins,2969961,S,36,32.0,10.0,Miami,St. Petersburg,FL,Practice Squad,
 BAL,practiceSquad,Carl Jones,4569428,LB,48,25.0,2.0,UCLA,Bakersfield,CA,Practice Squad,
 BAL,practiceSquad,Michael Jordan,4040622,G,67,28.0,7.0,Ohio State,Canton,MI,Practice Squad,
 BAL,practiceSquad,Harrison Mevis,4574716,PK,,24.0,2.0,Missouri,Warsaw,IN,Practice Squad,
-BAL,practiceSquad,Amani Oruwariye,3116175,CB,25,30.0,6.0,Penn State,Tampa,FL,Practice Squad,
 BAL,practiceSquad,Ty Pezza,5084402,TE,84,24.0,0.0,Brown,North Kingstown,RI,Practice Squad,
 BAL,practiceSquad,Austin Reed,4368343,QB,16,26.0,1.0,Western Kentucky,Saint Augustine Beach,FL,Practice Squad,
-BAL,practiceSquad,Kaimon Rucker,4433904,LB,56,24.0,1.0,North Carolina,Hartwell,GA,Practice Squad,
 BAL,practiceSquad,Lucas Scott,4879972,FB,47,23.0,1.0,Army,Binghamton,NY,Practice Squad,
 BAL,practiceSquad,K'Von Wallace,4035463,CB,25,29.0,7.0,Clemson,Richmond,VA,Practice Squad,
 BAL,practiceSquad,Lardarius Webb Jr.,5151144,CB,34,23.0,0.0,Wake Forest,Opelika,AL,Practice Squad,
@@ -328,7 +326,6 @@ CAR,offense,Trevor Etienne,4685350,RB,23,22.0,2.0,Georgia,Jennings,LA,Active,
 CAR,offense,Mitchell Evans,4683243,TE,84,23.0,2.0,Notre Dame,Wadsworth,OH,Active,
 CAR,offense,Stone Forsythe,4034962,OT,73,28.0,6.0,Florida,Winter Garden,FL,Active,
 CAR,offense,Luke Fortner,4035048,C,77,28.0,5.0,Kentucky,Sylvania,OH,Active,
-CAR,offense,Feleipe Franks,4034948,TE,81,28.0,4.0,Arkansas,Crawfordville,FL,Active,Out
 CAR,offense,Monroe Freeling,4870694,OT,57,22.0,0.0,Georgia,Charleston,SC,Active,
 CAR,offense,Sam Hecht,4874515,C,75,23.0,0.0,Kansas State,Shawnee,KS,Active,
 CAR,offense,Chuba Hubbard,4241416,RB,30,27.0,6.0,Oklahoma State,Sherwood Park,AB,Active,
@@ -337,6 +334,7 @@ CAR,offense,Haynes King,4428993,QB,16,25.0,0.0,Georgia Tech,Longview,TX,Active,
 CAR,offense,Damien Lewis,4362647,G,68,29.0,7.0,LSU,Canton,MS,Active,Questionable
 CAR,offense,Tetairoa McMillan,4685472,WR,4,23.0,2.0,Arizona,Waimanalo,HI,Active,
 CAR,offense,John Metchie III,4567096,WR,13,26.0,4.0,Alabama,Brampton,ON,Active,
+CAR,offense,David Moore,4212909,WR,83,31.0,8.0,East Central,Gainesville,TX,Active,
 CAR,offense,Kenny Pickett,4240703,QB,12,28.0,5.0,Pittsburgh,Oakhurst,NJ,Active,
 CAR,offense,Ja'seem Reed,4876995,WR,86,23.0,1.0,San Diego,Thousand Oaks,CA,Active,
 CAR,offense,Ja'Tavion Sanders,4431588,TE,0,23.0,3.0,Texas,Denton,TX,Active,
@@ -382,6 +380,7 @@ CAR,injuredReserveOrOut,Chris Brazzell II,5091739,WR,19,23.0,0.0,Tennessee,Midla
 CAR,injuredReserveOrOut,Brady Christensen,4256062,G,70,30.0,6.0,BYU,Bountiful,UT,Day-To-Day,Injured Reserve
 CAR,injuredReserveOrOut,Ikem Ekwonu,4427132,OT,79,26.0,5.0,NC State,Charlotte,NC,Day-To-Day,Out
 CAR,injuredReserveOrOut,Akayleb Evans,4244607,CB,29,27.0,5.0,Missouri,McKinney,TX,Day-To-Day,Injured Reserve
+CAR,injuredReserveOrOut,Feleipe Franks,4034948,TE,81,28.0,4.0,Arkansas,Crawfordville,FL,Day-To-Day,Injured Reserve
 CAR,injuredReserveOrOut,Jaycee Horn,4362847,CB,8,27.0,6.0,South Carolina,Alpharetta,GA,Day-To-Day,Injured Reserve
 CAR,injuredReserveOrOut,Cam Jackson,4687513,DT,99,24.0,2.0,Florida,Haynesville,LA,Day-To-Day,Injured Reserve
 CAR,injuredReserveOrOut,Xavier Legette,4430034,WR,17,25.0,3.0,South Carolina,Mullins,SC,Day-To-Day,Injured Reserve
@@ -395,7 +394,6 @@ CAR,practiceSquad,Claudin Cherelus,4256224,LB,53,27.0,4.0,Alcorn State,Golden Ga
 CAR,practiceSquad,Jake Curhan,4035870,OT,71,28.0,6.0,California,Larkspur,CA,Practice Squad,
 CAR,practiceSquad,Dan Jackson,4575115,S,38,26.0,2.0,Georgia,Gainesville,GA,Practice Squad,
 CAR,practiceSquad,Ahmani Marshall,4432374,RB,,24.0,,App State,Winston-Salem,NC,Practice Squad,
-CAR,practiceSquad,David Moore,4212909,WR,83,31.0,8.0,East Central,Gainesville,TX,Practice Squad,
 CAR,practiceSquad,Mapalo Mwansa,5279357,LB,58,22.0,1.0,,Peterborough,,Practice Squad,
 CAR,practiceSquad,C.J. Ravenell,4700676,DE,,26.0,2.0,Missouri Western,Santa Clarita,CA,Practice Squad,
 CAR,practiceSquad,Albert Reese IV,4683506,OT,76,24.0,0.0,Mississippi State,Edmonton,AB,Practice Squad,
@@ -424,7 +422,6 @@ CHI,offense,Sam Roush,4685504,TE,87,23.0,0.0,Stanford,Nashville,TN,Active,
 CHI,offense,D'Andre Swift,4259545,RB,4,27.0,7.0,Georgia,Philadelphia,PA,Active,
 CHI,offense,Zavion Thomas,4869748,WR,13,22.0,0.0,LSU,Woodmere,LA,Active,
 CHI,offense,Joe Thuney,2577773,G,62,34.0,11.0,NC State,Centerville,OH,Active,
-CHI,offense,Ozzy Trapilo,4432595,OT,75,25.0,2.0,Boston College,Norwell,MA,Active,Injured Reserve
 CHI,offense,Jahdae Walker,5160110,WR,9,24.0,2.0,Texas A&M,Cleveland,OH,Active,
 CHI,offense,Caleb Williams,4431611,QB,18,25.0,3.0,USC,Washington,DC,Active,
 CHI,offense,Darnell Wright,4426358,OT,58,25.0,4.0,Tennessee,Huntington,WV,Active,
@@ -440,12 +437,15 @@ CHI,defense,D'Marco Jackson,4241007,LB,48,28.0,5.0,App State,Spartanburg,SC,Acti
 CHI,defense,Grady Jarrett,2576492,DE,50,33.0,12.0,Clemson,Conyers,GA,Active,
 CHI,defense,Buddy Johnson,4240900,LB,47,27.0,5.0,Texas A&M,Dallas,TX,Active,
 CHI,defense,Jaylon Johnson,4243253,CB,1,27.0,7.0,Utah,Fresno,CA,Active,
+CHI,defense,Elijah Jones,4360203,CB,37,26.0,3.0,Boston College,Harlem,NY,Active,
+CHI,defense,Jamree Kromah,4372463,DE,59,26.0,1.0,James Madison,Glenarden,MD,Active,
 CHI,defense,Cam Lewis,3916577,CB,21,29.0,7.0,Buffalo,Detroit,MI,Active,Out
 CHI,defense,Jayden Loving,4877376,DT,91,23.0,0.0,Wake Forest,Hamilton,AL,Active,
 CHI,defense,James Lynch,4259181,DT,97,27.0,7.0,Baylor,Round Rock,TX,Active,
 CHI,defense,Malik Muhammad II,4870953,CB,24,22.0,0.0,Texas,Desoto,TX,Active,
 CHI,defense,Clark Phillips III,4429067,CB,20,24.0,4.0,Utah,Lakewood,CA,Active,Out
 CHI,defense,Jack Sanborn,4372576,LB,57,26.0,5.0,Wisconsin,Deer Park,IL,Active,
+CHI,defense,Marlen Sewell,4682641,S,36,23.0,0.0,Vanderbilt,Birmingham,AL,Active,
 CHI,defense,Noah Sewell,4430822,LB,44,24.0,4.0,Oregon,Malaeimi,,Active,
 CHI,defense,Jeffery Simmons,4035369,DT,99,29.0,8.0,Mississippi State,Macon,MS,Active,
 CHI,defense,Montez Sweat,3134690,DE,98,30.0,8.0,Mississippi State,Stone Mountain,GA,Active,
@@ -473,6 +473,7 @@ CHI,injuredReserveOrOut,Dayo Odeyingbo,4242659,DE,55,27.0,6.0,Vanderbilt,Irving,
 CHI,injuredReserveOrOut,Zavier Scott,4257364,RB,30,27.0,2.0,Maine,Fort Hood,TX,Day-To-Day,Injured Reserve
 CHI,injuredReserveOrOut,Nephi Sewell,4241611,LB,46,27.0,3.0,Utah,St. George,UT,Day-To-Day,Injured Reserve
 CHI,injuredReserveOrOut,Kentavius Street,3116726,DT,93,30.0,8.0,NC State,Greenville,NC,Day-To-Day,Injured Reserve
+CHI,injuredReserveOrOut,Ozzy Trapilo,4432595,OT,75,25.0,2.0,Boston College,Norwell,MA,Day-To-Day,Injured Reserve
 CHI,practiceSquad,Caden Barnett,4709983,G,76,23.0,0.0,Wyoming,Justin,TX,Practice Squad,Out
 CHI,practiceSquad,Earnest Brown IV,4242292,DE,99,27.0,3.0,Northwestern,Aubrey,TX,Practice Squad,
 CHI,practiceSquad,Josh Butler,3929814,CB,,30.0,3.0,Michigan State,Mesquite,TX,Practice Squad,
@@ -481,13 +482,10 @@ CHI,practiceSquad,KC Eziomume,4769880,CB,20,24.0,0.0,Tulane,Acworth,GA,Practice 
 CHI,practiceSquad,Rivaldo Fairweather,4605858,TE,86,24.0,1.0,Auburn,Lauderhill,FL,Practice Squad,
 CHI,practiceSquad,Beau Gardner,4696723,LS,45,24.0,0.0,Georgia,San Francisco,CA,Practice Squad,
 CHI,practiceSquad,Christian Jones,4362103,OT,,26.0,3.0,Texas,Cypress,TX,Practice Squad,
-CHI,practiceSquad,Elijah Jones,4360203,CB,37,26.0,3.0,Boston College,Harlem,NY,Practice Squad,
-CHI,practiceSquad,Jamree Kromah,4372463,DE,59,26.0,1.0,James Madison,Glenarden,MD,Practice Squad,
 CHI,practiceSquad,Wayne Matthews III,4684963,LB,35,24.0,0.0,Michigan State,Largo,MD,Practice Squad,
 CHI,practiceSquad,Scotty Miller,3914397,WR,35,29.0,8.0,Bowling Green,Barrington,IL,Practice Squad,
 CHI,practiceSquad,Dameon Pierce,4360238,RB,39,26.0,5.0,Florida,Bainbridge,GA,Practice Squad,
 CHI,practiceSquad,JP Richardson,4685183,WR,83,24.0,1.0,TCU,Missouri City,TX,Practice Squad,
-CHI,practiceSquad,Marlen Sewell,4682641,S,36,23.0,0.0,Vanderbilt,Birmingham,AL,Practice Squad,
 CHI,practiceSquad,Keidron Smith,4372418,DB,,27.0,2.0,Kentucky,West Palm Beach,FL,Practice Squad,
 CIN,offense,Jacob Bayer,4879478,C,69,24.0,1.0,Arkansas State,Grandview,TX,Active,
 CIN,offense,Tahj Brooks,4429299,RB,25,24.0,2.0,Texas Tech,Manor,TX,Active,
@@ -574,6 +572,7 @@ CLE,offense,Harold Fannin Jr.,5083076,TE,44,22.0,2.0,Bowling Green,Canton,OH,Act
 CLE,offense,Spencer Fano,4870723,OT,55,22.0,0.0,Utah,Spanish Fork,UT,Active,
 CLE,offense,Dillon Gabriel,4427238,QB,6,25.0,2.0,Oregon,Mililani,HI,Active,
 CLE,offense,Taylen Green,4431325,QB,15,24.0,0.0,Arkansas,Lewisville,TX,Active,
+CLE,offense,Hassan Haskins,4372071,RB,27,27.0,4.0,Michigan,St. Louis,MO,Active,
 CLE,offense,Jimmy Horn Jr.,4708486,WR,19,24.0,2.0,Colorado,Sanford,FL,Active,
 CLE,offense,Tytus Howard,3131498,OT,71,30.0,8.0,Alabama State,Monroeville,AL,Active,
 CLE,offense,Elgton Jenkins,3115485,C,74,30.0,8.0,Mississippi State,Clarksdale,MS,Active,
@@ -590,6 +589,7 @@ CLE,offense,Tylan Wallace,4241424,WR,16,27.0,6.0,Oklahoma State,Fort Worth,TX,Ac
 CLE,offense,Blake Whiteheart,4362018,TE,86,26.0,4.0,Wake Forest,Winston-Salem,NC,Active,
 CLE,offense,Luke Wypler,4430806,C,56,25.0,4.0,Ohio State,Montvale,NJ,Active,
 CLE,offense,Zak Zinter,4433963,G,70,25.0,3.0,Michigan,North Andover,MA,Active,
+CLE,defense,Krys Barnes,4035817,LB,43,28.0,7.0,UCLA,Bakersfield,CA,Active,
 CLE,defense,Derek Barnett,3115336,DE,97,30.0,10.0,Tennessee,Nashville,TN,Active,
 CLE,defense,Mekhi Blackmon,4360677,CB,29,27.0,4.0,USC,East Palo Alto,CA,Active,
 CLE,defense,Tyson Campbell,4379397,CB,7,26.0,6.0,Georgia,Plantation,FL,Active,
@@ -627,13 +627,11 @@ CLE,injuredReserveOrOut,Carson Schwesinger,4876017,LB,49,23.0,2.0,UCLA,Moorpark,
 CLE,injuredReserveOrOut,Edefuan Ulofoshio,4374280,LB,54,26.0,2.0,Washington,Anchorage,AK,Day-To-Day,Injured Reserve
 CLE,injuredReserveOrOut,Deshaun Watson,3122840,QB,4,31.0,10.0,Clemson,Gainesville,GA,Day-To-Day,Injured Reserve
 CLE,injuredReserveOrOut,Alex Wright,4570119,DE,91,26.0,5.0,UAB,Elba,AL,Day-To-Day,Injured Reserve
-CLE,practiceSquad,Krys Barnes,4035817,LB,43,28.0,7.0,UCLA,Bakersfield,CA,Practice Squad,
 CLE,practiceSquad,Ulysses Bentley IV,4426689,RB,,25.0,,Ole Miss,Houston,TX,Practice Squad,
 CLE,practiceSquad,Michael Coats Jr.,5160391,CB,39,25.0,0.0,West Virginia,Louisville,MS,Practice Squad,
 CLE,practiceSquad,Obinna Eze,4243386,OT,,28.0,1.0,TCU,Nashville,TN,Practice Squad,
 CLE,practiceSquad,Logan Fano,5080699,DE,97,24.0,0.0,Utah,Spanish Fork,UT,Practice Squad,
 CLE,practiceSquad,Xavier Guillory,4695910,WR,,25.0,,Arizona State,Spokane,WA,Practice Squad,
-CLE,practiceSquad,Hassan Haskins,4372071,RB,27,27.0,4.0,Michigan,St. Louis,MO,Practice Squad,
 CLE,practiceSquad,KT Leveston,4373079,OT,72,27.0,3.0,Kansas State,Waco,TX,Practice Squad,
 CLE,practiceSquad,Wes Pahl,4690083,P,36,24.0,0.0,Oklahoma State,Columbus,GA,Practice Squad,
 CLE,practiceSquad,Germaine Pratt,3116724,LB,,30.0,7.0,NC State,High Point,NC,Practice Squad,
@@ -645,6 +643,7 @@ CLE,practiceSquad,Nathaniel Watson,4362895,LB,40,26.0,3.0,Mississippi State,Mapl
 DAL,offense,Cooper Beebe,4426663,C,56,25.0,3.0,Kansas State,Kansas City,KS,Active,
 DAL,offense,Tyler Booker,4685263,G,52,22.0,2.0,Alabama,New Haven,CT,Active,
 DAL,offense,Camden Brown,4808759,WR,80,22.0,0.0,Georgia Southern,Monroe,LA,Active,
+DAL,offense,Jashaun Corbin,4372519,RB,36,26.0,2.0,Florida State,Rockledge,FL,Active,
 DAL,offense,Jake Ferguson,4242355,TE,87,27.0,5.0,Wisconsin,Madison,WI,Active,Questionable
 DAL,offense,Ryan Flournoy,5083754,WR,19,27.0,3.0,Southeast Missouri State,Hazel Crest,IL,Active,
 DAL,offense,Tyler Guyton,4609048,OT,60,25.0,3.0,Oklahoma,Manor,TX,Active,
@@ -661,6 +660,7 @@ DAL,offense,George Pickens,4426354,WR,3,25.0,5.0,Georgia,Hoover,AL,Active,
 DAL,offense,Dak Prescott,2577417,QB,4,33.0,11.0,Mississippi State,Haughton,LA,Active,
 DAL,offense,Luke Schoonmaker,4372096,TE,86,28.0,4.0,Michigan,Hamden,CT,Active,
 DAL,offense,Drew Shelton,4685554,OT,67,22.0,0.0,Penn State,Downingtown,PA,Active,
+DAL,offense,Anthony Smith,4685110,WR,83,24.0,0.0,East Carolina,Huntingtown,MD,Active,
 DAL,offense,Tyler Smith,4568652,G,73,25.0,5.0,Tulsa,Fort Worth,TX,Active,
 DAL,offense,Brevyn Spann-Ford,4360967,TE,89,26.0,3.0,Minnesota,Saint Cloud,MN,Active,
 DAL,offense,Terence Steele,3915834,OT,78,29.0,7.0,Texas Tech,Cibolo,TX,Active,
@@ -705,7 +705,6 @@ DAL,injuredReserveOrOut,Tyler Goodson,4429676,RB,32,26.0,4.0,Iowa,Suwanee,GA,Day
 DAL,injuredReserveOrOut,Matt Hennessy,4044138,C,72,29.0,7.0,Temple,Bardonia,NY,Day-To-Day,Injured Reserve
 DAL,injuredReserveOrOut,LT Overton,4870960,DT,99,22.0,0.0,Alabama,Milton,GA,Day-To-Day,Injured Reserve
 DAL,practiceSquad,Israel Abanikanda,4429202,RB,37,24.0,3.0,Pittsburgh,Brooklyn,NY,Practice Squad,
-DAL,practiceSquad,Jashaun Corbin,4372519,RB,36,26.0,2.0,Florida State,Rockledge,FL,Practice Squad,
 DAL,practiceSquad,Tommy Dunn Jr.,4689364,DT,95,24.0,0.0,Kansas,Garland,TX,Practice Squad,
 DAL,practiceSquad,Tyrek Funderburk,4367330,CB,,26.0,2.0,App State,Indian Trail,NC,Practice Squad,
 DAL,practiceSquad,Jordan Hudson,4685409,WR,18,23.0,0.0,SMU,Garland,TX,Practice Squad,
@@ -715,7 +714,6 @@ DAL,practiceSquad,Jake Kubas,4383405,G,,26.0,2.0,North Dakota State,Dickinson,ND
 DAL,practiceSquad,Isaiah Land,4574551,LB,58,26.0,3.0,Florida A&M,Buffalo,NY,Practice Squad,
 DAL,practiceSquad,Adedayo Odeleye,5066095,DT,96,29.0,1.0,,,,Practice Squad,
 DAL,practiceSquad,Curtis Robinson,4044448,LB,42,28.0,5.0,Stanford,Irvine,CA,Practice Squad,
-DAL,practiceSquad,Anthony Smith,4685110,WR,83,24.0,0.0,East Carolina,Huntingtown,MD,Practice Squad,
 DAL,practiceSquad,Juanyeh Thomas,4360590,S,43,26.0,4.0,Georgia Tech,Niceville,FL,Practice Squad,
 DAL,practiceSquad,Kyle Trask,4034946,QB,,28.0,5.0,Florida,Manvel,TX,Practice Squad,
 DAL,practiceSquad,Michael Trigg,4594749,TE,46,24.0,0.0,Baylor,Tampa,FL,Practice Squad,
@@ -731,6 +729,7 @@ DEN,offense,Evan Engram,3051876,TE,1,32.0,10.0,Ole Miss,Powder Springs,GA,Active
 DEN,offense,Alex Forsyth,4242503,C,54,27.0,4.0,Oregon,West Linn,OR,Active,
 DEN,offense,Troy Franklin,4431280,WR,11,23.0,3.0,Oregon,East Palo Alto,CA,Active,
 DEN,offense,RJ Harvey,4568490,RB,12,25.0,2.0,UCF,Orlando,FL,Active,
+DEN,offense,Lil'Jordan Humphrey,4039057,WR,5,28.0,7.0,Texas,Southlake,TX,Active,
 DEN,offense,Kolbe Katsis,5225419,WR,81,24.0,0.0,Northern Arizona,Owasso,OK,Active,
 DEN,offense,Mike McGlinchey,3052885,OT,69,31.0,9.0,Notre Dame,Philadelphia,PA,Active,
 DEN,offense,Quinn Meinerz,4608138,G,77,28.0,6.0,Wisconsin Whitewater,Hartford,WI,Active,
@@ -787,7 +786,6 @@ DEN,injuredReserveOrOut,Caleb Lohner,4432208,TE,84,25.0,1.0,Utah,Flower Mound,TX
 DEN,practiceSquad,David Ebuka Agoha,5144941,DE,,25.0,1.0,,Aguleri,,Practice Squad,
 DEN,practiceSquad,Michael Bandy,4034704,WR,83,29.0,3.0,San Diego,La Mirada,CA,Practice Squad,
 DEN,practiceSquad,Jahfari Harvey,4427408,DE,,25.0,1.0,SMU,Port Saint Lucie,FL,Practice Squad,
-DEN,practiceSquad,Lil'Jordan Humphrey,4039057,WR,5,28.0,7.0,Texas,Southlake,TX,Practice Squad,
 DEN,practiceSquad,Dane Key,4685424,WR,32,23.0,0.0,Nebraska,Lexington,KY,Practice Squad,
 DEN,practiceSquad,Lucas Krull,4360231,TE,85,28.0,4.0,Pittsburgh,Shawnee,KS,Practice Squad,
 DEN,practiceSquad,Jordan Miller,4362524,DT,,26.0,1.0,SMU,Jacksonville,FL,Practice Squad,
@@ -812,16 +810,18 @@ DET,offense,Justin Jackson,3116136,RB,38,30.0,6.0,Northwestern,Carol Stream,IL,A
 DET,offense,Sam LaPorta,4430027,TE,87,25.0,4.0,Iowa,Highland,IL,Active,
 DET,offense,Christian Mahogany,4427864,G,73,26.0,3.0,Boston College,Elmwood Park,NJ,Active,
 DET,offense,Tay Martin,4245144,WR,17,29.0,1.0,Oklahoma State,Houma,LA,Active,
-DET,offense,Seth McLaughlin,4429187,C,65,25.0,1.0,Ohio State,Buford,GA,Active,
 DET,offense,Blake Miller,5081450,OT,76,22.0,0.0,Clemson,Strongsville,OH,Active,Out
+DET,offense,Jimmy Morrissey,4046165,C,67,28.0,3.0,Pittsburgh,Huntingdon Valley,PA,Active,
 DET,offense,Isiah Pacheco,4361529,RB,10,27.0,5.0,Rutgers,Vineland,NJ,Active,Out
 DET,offense,Tate Ratledge,4429035,G,69,25.0,2.0,Georgia,Rome,GA,Active,
 DET,offense,Jacob Saylors,4383429,RB,25,26.0,2.0,East Tennessee State,Jasper,TN,Active,
 DET,offense,Juice Scruggs,4361425,G,70,26.0,4.0,Penn State,Ashtabula,OH,Active,
+DET,offense,Jabari Small,4432545,RB,26,25.0,1.0,Tennessee,Memphis,TN,Active,
 DET,offense,Amon-Ra St. Brown,4374302,WR,14,27.0,6.0,USC,Anaheim Hills,CA,Active,
 DET,offense,Isaac TeSlaa,5123663,WR,18,24.0,2.0,Arkansas,Hudsonville,MI,Active,
 DET,offense,Sione Vaki,4912274,RB,33,25.0,3.0,Utah,Antioch,CA,Active,Out
 DET,offense,Jameson Williams,4426388,WR,1,25.0,5.0,Alabama,St. Louis,MO,Active,
+DET,offense,Cedrick Wilson Jr.,4036335,WR,86,31.0,9.0,Boise State,Memphis,TN,Active,
 DET,offense,Brock Wright,4242392,TE,89,28.0,6.0,Notre Dame,Cypress,TX,Active,
 DET,defense,Keith Abney II,5093004,CB,6,21.0,0.0,Arizona State,Dallas,TX,Active,
 DET,defense,Derrick Barnes,4260409,LB,55,27.0,6.0,Purdue,Covington,KY,Active,
@@ -882,18 +882,16 @@ DET,practiceSquad,Anthony Lucas,4685442,DE,61,22.0,0.0,USC,Scottsdale,AZ,Practic
 DET,practiceSquad,Jeffrey M'ba,5081056,DT,,27.0,0.0,SMU,Libreville,,Practice Squad,
 DET,practiceSquad,Jackson Meeks,4602788,WR,13,23.0,1.0,Syracuse,Phenix City,AL,Practice Squad,
 DET,practiceSquad,Mason Miller,4693332,G,63,25.0,1.0,North Dakota State,Ada,MN,Practice Squad,Out
-DET,practiceSquad,Jimmy Morrissey,4046165,C,67,28.0,3.0,Pittsburgh,Huntingdon Valley,PA,Practice Squad,
 DET,practiceSquad,Owen Pappoe,4567219,LB,51,26.0,4.0,Auburn,Lawrenceville,GA,Practice Squad,
-DET,practiceSquad,Jabari Small,4432545,RB,26,25.0,1.0,Tennessee,Memphis,TN,Practice Squad,
 DET,practiceSquad,Colby Sorsdal,4367775,OT,74,26.0,4.0,William & Mary,Pittsburgh,PA,Practice Squad,
 DET,practiceSquad,Taki Taimani,4361114,DT,74,27.0,2.0,Oregon,Salt Lake City,UT,Practice Squad,
 DET,practiceSquad,Nick Whiteside,5143915,CB,38,26.0,2.0,Saginaw Valley State,,,Practice Squad,
-DET,practiceSquad,Cedrick Wilson Jr.,4036335,WR,86,31.0,9.0,Boise State,Memphis,TN,Practice Squad,
 GB,offense,Tanner Arkin,4683308,TE,84,23.0,0.0,Illinois,Fort Collins,CO,Active,
 GB,offense,Aaron Banks,4242390,G,65,29.0,6.0,Notre Dame,Alameda,CA,Active,Questionable
 GB,offense,Anthony Belton,4873706,OT,71,25.0,2.0,NC State,Tallahassee,FL,Active,
 GB,offense,Chris Brooks,3149687,RB,30,26.0,4.0,BYU,Oceanside,CA,Active,
 GB,offense,Jager Burton,4569661,C,52,24.0,0.0,Kentucky,Lexington,KY,Active,
+GB,offense,Drake Dabney,4429466,TE,49,24.0,1.0,TCU,Cypress,TX,Active,
 GB,offense,Travis Glover,4361904,OT,79,26.0,3.0,Georgia State,Vienna,GA,Active,
 GB,offense,Matthew Golden,4701936,WR,0,23.0,2.0,Texas,Houston,TX,Active,
 GB,offense,Josh Jacobs,4047365,RB,8,28.0,8.0,Alabama,Tulsa,OK,Active,
@@ -931,6 +929,7 @@ GB,defense,Nick Niemann,4036141,LB,31,29.0,6.0,Iowa,Sycamore,IL,Active,
 GB,defense,Keisean Nixon,4259493,CB,25,29.0,8.0,South Carolina,Compton,CA,Active,
 GB,defense,Kitan Oladapo,4374037,S,27,26.0,3.0,Oregon State,Happy Valley,OR,Active,
 GB,defense,Micah Parsons,4361423,DE,1,27.0,6.0,Penn State,Harrisburg,PA,Active,
+GB,defense,Mazi Smith,4426347,DT,63,25.0,5.0,Michigan,Grand Rapids,MI,Active,
 GB,defense,Barryn Sorrell,4683643,DE,99,23.0,2.0,Texas,New Orleans,LA,Active,
 GB,defense,Benjamin St-Juste,4258206,CB,21,29.0,6.0,Minnesota,Montreal,PQ,Active,
 GB,defense,Carrington Valentine,4430965,CB,24,25.0,4.0,Kentucky,Cincinnati,OH,Active,
@@ -944,7 +943,7 @@ GB,specialTeam,Daniel Whelan,4248789,P,19,27.0,4.0,UC Davis,Rancho Mirage,CA,Act
 GB,injuredReserveOrOut,Zach Bako-Bewele,4240435,OT,50,27.0,5.0,Wake Forest,Prairieville,LA,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Johnathan Baldwin II,4709980,S,37,23.0,1.0,UNLV,Houston,TX,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Warren Brinson,4429136,DT,91,24.0,2.0,Georgia,Savannah,GA,Day-To-Day,Injured Reserve
-GB,injuredReserveOrOut,Karl Brooks,4373423,DT,94,26.0,4.0,Bowling Green,Lansing,MI,Day-To-Day,Out
+GB,injuredReserveOrOut,Karl Brooks,4373423,DT,94,26.0,4.0,Bowling Green,Lansing,MI,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Edgerrin Cooper,4430438,LB,56,25.0,3.0,Texas A&M,Covington,LA,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Javon Hargrave,2983055,DT,98,33.0,11.0,South Carolina State,Salisbury,NC,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Tucker Kraft,4572680,TE,85,26.0,4.0,South Dakota State,Timber Lake,SD,Day-To-Day,Injured Reserve
@@ -955,7 +954,6 @@ GB,injuredReserveOrOut,Josh Whyle,4360086,TE,81,27.0,4.0,Cincinnati,Cincinnati,O
 GB,injuredReserveOrOut,Thomas Yassmin,4361027,TE,84,27.0,1.0,Utah,Sydney,NSW,Day-To-Day,Injured Reserve
 GB,practiceSquad,Dalton Cooper,4426972,OT,78,25.0,1.0,Oklahoma State,Prague,OK,Practice Squad,
 GB,practiceSquad,Elijah Culp,4572261,CB,,22.0,,James Madison,Charlotte,NC,Practice Squad,
-GB,practiceSquad,Drake Dabney,4429466,TE,49,24.0,1.0,TCU,Cypress,TX,Practice Squad,
 GB,practiceSquad,Mohamoud Diabate,4567403,LB,48,25.0,4.0,Utah,Auburn,AL,Practice Squad,
 GB,practiceSquad,Kenny Fletcher Jr.,4746099,TE,,23.0,0.0,Rutgers,Delran,NJ,Practice Squad,
 GB,practiceSquad,Domani Jackson,4685402,CB,20,24.0,0.0,Alabama,San Diego,CA,Practice Squad,
@@ -967,7 +965,6 @@ GB,practiceSquad,Coleman Owen,4578436,WR,13,25.0,1.0,Ohio,Gilbert,AZ,Practice Sq
 GB,practiceSquad,Jason Pinnock,4240706,S,,27.0,6.0,Pittsburgh,Windsor,CT,Practice Squad,
 GB,practiceSquad,Jordon Riley,4240677,DT,97,28.0,3.0,Oregon,New Bern,NC,Practice Squad,
 GB,practiceSquad,Quincy Skinner Jr.,4572380,WR,,23.0,1.0,Vanderbilt,Pompano Beach,FL,Practice Squad,
-GB,practiceSquad,Mazi Smith,4426347,DT,63,25.0,5.0,Michigan,Grand Rapids,MI,Practice Squad,
 GB,practiceSquad,Dillon Wade,4581189,G,68,24.0,0.0,Auburn,Houston,TX,Practice Squad,
 GB,practiceSquad,Xavier Williams,5164887,S,,24.0,,Cincinnati,Mcdonough,GA,Practice Squad,
 HOU,offense,Jake Andrews,4362732,C,60,27.0,4.0,Troy,Millbrook,AL,Active,
@@ -983,6 +980,7 @@ HOU,offense,Marvin Harrison Jr.,4432708,WR,18,24.0,3.0,Ohio State,Philadelphia,P
 HOU,offense,Xavier Hutchinson,4686422,WR,19,26.0,4.0,Iowa State,Jacksonville,FL,Active,
 HOU,offense,Ed Ingram,4242227,G,69,27.0,5.0,LSU,Desoto,TX,Active,Out
 HOU,offense,Brevin Jordan,4362504,TE,9,26.0,6.0,Miami,Las Vegas,NV,Active,
+HOU,offense,Jawhar Jordan,4429939,RB,25,27.0,1.0,Louisville,Long Island,NY,Active,
 HOU,offense,Marlin Klein,4695705,TE,83,24.0,0.0,Michigan,Cologne,,Active,Out
 HOU,offense,Woody Marks,4429059,RB,4,25.0,2.0,USC,Atlanta,GA,Active,
 HOU,offense,Davis Mills,4242546,QB,10,28.0,6.0,Stanford,Duluth,GA,Active,
@@ -1047,7 +1045,6 @@ HOU,practiceSquad,John Bullock,4569563,LB,59,25.0,2.0,Nebraska,Omaha,NE,Practice
 HOU,practiceSquad,Austin Deculus,4242229,OT,73,27.0,4.0,LSU,Mamou,LA,Practice Squad,
 HOU,practiceSquad,Sabastian Harsh,4699802,DE,54,25.0,0.0,NC State,Scottsbluff,NE,Practice Squad,
 HOU,practiceSquad,Ja'Marcus Ingram,4240059,CB,20,29.0,3.0,Buffalo,Dallas,TX,Practice Squad,
-HOU,practiceSquad,Jawhar Jordan,4429939,RB,25,27.0,1.0,Louisville,Long Island,NY,Practice Squad,
 HOU,practiceSquad,Josh Kelly,4575558,WR,85,25.0,1.0,Texas Tech,Fresno,CA,Practice Squad,
 HOU,practiceSquad,Jesse Luketa,4361419,LB,,27.0,4.0,Penn State,Ottawa,ON,Practice Squad,
 HOU,practiceSquad,James Neal III,5081880,OT,70,23.0,0.0,Iowa State,Grayson,GA,Practice Squad,Out
@@ -1070,8 +1067,8 @@ IND,offense,Matt Goncalves,4427298,G,71,25.0,3.0,Pittsburgh,Manorville,NY,Active
 IND,offense,Anthony Gould,4429684,WR,6,25.0,3.0,Oregon State,Leavenworth,KS,Active,
 IND,offense,Easton Kilty,4696488,G,64,24.0,1.0,Kansas State,Stratford,WI,Active,
 IND,offense,Riley Leonard,4683423,QB,15,24.0,2.0,Notre Dame,Fairhope,AL,Active,
-IND,offense,Will Mallory,4362523,TE,86,27.0,4.0,Miami,Jacksonville,FL,Active,Injured Reserve
 IND,offense,Seth McGowan,4686468,RB,20,25.0,0.0,Kentucky,Mesquite,TX,Active,
+IND,offense,Sean McKeon,4036275,TE,49,28.0,5.0,Michigan,Dudley,MA,Active,
 IND,offense,Wanya Morris,4570577,OT,73,26.0,4.0,Oklahoma,Grayson,GA,Active,
 IND,offense,Drew Ogletree,4722908,TE,85,28.0,5.0,Youngstown State,Dayton,OH,Active,Out
 IND,offense,Bernhard Raimann,4362580,OT,79,29.0,5.0,Central Michigan,Steinbrunn,,Active,
@@ -1097,8 +1094,8 @@ IND,defense,Kapena Gushiken,5153072,CB,34,24.0,0.0,Ole Miss,Pukalani,HI,Active,
 IND,defense,A.J. Haulcy,4905664,S,25,22.0,0.0,LSU,Houston,TX,Active,
 IND,defense,Arden Key,3843843,DE,98,30.0,9.0,LSU,Atlanta,GA,Active,Out
 IND,defense,Laiatu Latu,4426473,DE,97,25.0,3.0,UCLA,Sacramento,CA,Active,
-IND,defense,Carl Lawson,3051911,DE,96,31.0,9.0,Auburn,Alpharetta,GA,Active,
 IND,defense,Jonathan Owens,4331768,S,38,31.0,8.0,Missouri Western,St. Louis,MO,Active,
+IND,defense,Cameron Sample,4243923,DE,69,27.0,5.0,Tulane,Snellville,GA,Active,
 IND,defense,Tim Smith,4692033,DT,93,24.0,1.0,Alabama,Gifford,FL,Active,
 IND,defense,Grover Stewart,4058825,DT,90,33.0,10.0,Albany State,Camilla,GA,Active,
 IND,defense,Cam Taylor-Britt,4361196,CB,29,27.0,5.0,Nebraska,Montgomery,AL,Active,
@@ -1118,6 +1115,7 @@ IND,injuredReserveOrOut,Micheal Clemons,4240896,DE,72,29.0,5.0,Texas A&M,Garland
 IND,injuredReserveOrOut,Caden Curry,4685324,LB,55,23.0,0.0,Ohio State,Greenwood,IN,Day-To-Day,Injured Reserve
 IND,injuredReserveOrOut,Akeem Davis-Gaither,3917142,LB,51,29.0,7.0,App State,Thomasville,NC,Day-To-Day,Injured Reserve
 IND,injuredReserveOrOut,Sauce Gardner,4427250,CB,1,25.0,5.0,Cincinnati,Detroit,MI,Day-To-Day,Injured Reserve
+IND,injuredReserveOrOut,Will Mallory,4362523,TE,86,27.0,4.0,Miami,Jacksonville,FL,Day-To-Day,Injured Reserve
 IND,injuredReserveOrOut,D.J. Montgomery,4249030,WR,2,30.0,5.0,Austin Peay,Durant,MS,Day-To-Day,Injured Reserve
 IND,injuredReserveOrOut,Alec Pierce,4360078,WR,14,26.0,5.0,Cincinnati,Glen Ellyn,IL,Day-To-Day,Injured Reserve
 IND,injuredReserveOrOut,Carson Towt,4702120,TE,45,25.0,0.0,Notre Dame,Gilbert,AZ,Day-To-Day,Injured Reserve
@@ -1132,13 +1130,13 @@ IND,practiceSquad,Anthony Kendall,5143279,CB,40,27.0,3.0,Baldwin Wallace,Port Ri
 IND,practiceSquad,Roy Mbaeteka,5024661,OT,78,26.0,1.0,,Benin City,,Practice Squad,
 IND,practiceSquad,Mitchell Melton,4693205,DE,54,24.0,0.0,Virginia,Silver Spring,MD,Practice Squad,
 IND,practiceSquad,Nolan Rucci,4431587,OT,76,24.0,0.0,Penn State,Lititz,PA,Practice Squad,
-IND,practiceSquad,Cameron Sample,4243923,DE,,27.0,5.0,Tulane,Snellville,GA,Practice Squad,
 IND,practiceSquad,Daniel Scott,4242415,S,32,28.0,4.0,California,Pasadena,CA,Practice Squad,
 IND,practiceSquad,Samori Toure,4027873,WR,,28.0,,Nebraska,Portland,OR,Practice Squad,
 IND,practiceSquad,Nick Westbrook-Ikhine,3929785,WR,12,29.0,7.0,Indiana,Lake Mary,FL,Practice Squad,
 JAX,offense,Ameer Abdullah,2576336,RB,20,33.0,12.0,Nebraska,Homewood,AL,Active,
 JAX,offense,LeQuint Allen Jr.,4911851,RB,5,22.0,2.0,Syracuse,Millville,NJ,Active,
 JAX,offense,Nate Boerkircher,4686248,TE,87,25.0,0.0,Texas A&M,Aurora,NE,Active,
+JAX,offense,Carter Bradley,4362260,QB,10,26.0,1.0,South Alabama,Jacksonville,FL,Active,
 JAX,offense,Josh Cameron,4879194,WR,19,23.0,0.0,Baylor,Cedar Park,TX,Active,
 JAX,offense,Geron Christian,3916414,OT,61,30.0,9.0,Louisville,Ocala,FL,Active,
 JAX,offense,Ezra Cleveland,4048231,G,76,28.0,7.0,Boise State,Spanaway,WA,Active,
@@ -1186,6 +1184,7 @@ JAX,defense,Albert Regis,4612298,DT,98,23.0,0.0,Texas A&M,La Porte,TX,Active,
 JAX,defense,Cam'Ron Silmon-Craig,4877475,S,42,24.0,1.0,Colorado,Birmingham,AL,Active,
 JAX,defense,Danny Striggow,4573319,DE,92,24.0,2.0,Minnesota,Long Lake,MN,Active,
 JAX,defense,Jahlani Tavai,3124587,LB,31,30.0,9.0,Hawai'i,Inglewood,CA,Active,
+JAX,defense,Keith Taylor,4243332,CB,32,27.0,4.0,Washington,Long Beach,CA,Active,
 JAX,defense,Bryan Thomas Jr.,4836472,DE,57,22.0,0.0,South Carolina,Windermere,FL,Active,
 JAX,defense,Travon Walker,4426349,DE,44,25.0,5.0,Georgia,Thomaston,GA,Active,
 JAX,defense,Wesley Williams,4832922,DE,97,22.0,0.0,Duke,Gainesville,VA,Active,
@@ -1208,7 +1207,6 @@ JAX,injuredReserveOrOut,Eric Murray,2970716,S,29,32.0,11.0,Minnesota,Milwaukee,W
 JAX,injuredReserveOrOut,Sam Mustipher,3129307,C,69,30.0,6.0,Notre Dame,Owings Mills,MD,Day-To-Day,Injured Reserve
 JAX,practiceSquad,Brenden Bates,4362603,TE,,27.0,3.0,Kentucky,Cincinnati,OH,Practice Squad,
 JAX,practiceSquad,T.J. Bollers,4431162,DT,94,24.0,0.0,California,Tiffin,IA,Practice Squad,
-JAX,practiceSquad,Carter Bradley,4362260,QB,10,26.0,1.0,South Alabama,Jacksonville,FL,Practice Squad,
 JAX,practiceSquad,Cody Ford,3707061,OT,61,29.0,8.0,Oklahoma,Pineville,LA,Practice Squad,
 JAX,practiceSquad,Alijah Huzzie,4577494,CB,21,25.0,1.0,North Carolina,LaGrange,GA,Practice Squad,
 JAX,practiceSquad,Tim Jones,4245131,WR,13,28.0,4.0,Southern Miss,Biloxi,MS,Practice Squad,
@@ -1217,7 +1215,6 @@ JAX,practiceSquad,Jimto Obidegwu,4684970,OT,62,23.0,0.0,North Texas,Brandywine,M
 JAX,practiceSquad,BJ Ojulari,4429111,LB,51,24.0,4.0,LSU,Marietta,GA,Practice Squad,
 JAX,practiceSquad,Trebor Pena,4575862,WR,86,24.0,0.0,Penn State,Ocean Township,NJ,Practice Squad,
 JAX,practiceSquad,J'Mari Taylor,4713118,RB,30,24.0,0.0,Virginia,Charlotte,NC,Practice Squad,
-JAX,practiceSquad,Keith Taylor,4243332,CB,32,27.0,4.0,Washington,Long Beach,CA,Practice Squad,
 JAX,practiceSquad,Austin Trammell,4244856,WR,81,28.0,4.0,Rice,Spring,TX,Practice Squad,
 JAX,practiceSquad,Michael Wortham,5152117,WR,0,24.0,0.0,Montana,North Highlands,CA,Practice Squad,
 JAX,practiceSquad,Kilian Zierer,4689088,OT,78,26.0,2.0,Auburn,Munich,,Practice Squad,
@@ -1325,6 +1322,7 @@ LV,offense,Aidan O'Connell,4260394,QB,12,28.0,4.0,Purdue,Long Grove,IL,Active,
 LV,offense,Caleb Rogers,4433889,G,76,25.0,2.0,Texas Tech,Mansfield,TX,Active,
 LV,offense,Carter Runyon,5155825,TE,84,25.0,2.0,Towson,Fairfax,VA,Active,
 LV,offense,Ian Thomas,4045305,TE,80,30.0,9.0,Indiana,Baltimore,MD,Active,
+LV,offense,Deven Thompkins,4374187,WR,83,26.0,5.0,Utah State,Fort Myers,FL,Active,
 LV,offense,Dont'e Thornton Jr.,4432775,WR,10,24.0,2.0,Tennessee,Baltimore,MD,Active,
 LV,offense,Tre Tucker,4428718,WR,1,25.0,4.0,Cincinnati,Akron,OH,Active,
 LV,offense,Mike Washington Jr.,4686658,RB,4,23.0,0.0,Arkansas,Utica,NY,Active,
@@ -1378,7 +1376,6 @@ LV,practiceSquad,Azeez Ojulari,4379409,LB,,26.0,6.0,Georgia,Marietta,GA,Practice
 LV,practiceSquad,Will Putnam,4426393,C,67,26.0,2.0,Clemson,Tampa,FL,Practice Squad,
 LV,practiceSquad,Brett Rypien,3722362,QB,,30.0,8.0,Boise State,Spokane,WA,Practice Squad,
 LV,practiceSquad,Cian Slone,5153665,DE,48,24.0,0.0,NC State,Rocklin,CA,Practice Squad,
-LV,practiceSquad,Deven Thompkins,4374187,WR,83,26.0,5.0,Utah State,Fort Myers,FL,Practice Squad,
 LV,practiceSquad,A.J. Woods,4428932,CB,,25.0,1.0,Pittsburgh,Germantown,MD,Practice Squad,
 LV,practiceSquad,Owen Wright,4249616,RB,,27.0,2.0,Monmouth,Bethesda,MD,Practice Squad,
 LAC,offense,Joe Alt,4683487,OT,76,23.0,3.0,Notre Dame,North Oaks,MN,Active,
@@ -1456,6 +1453,7 @@ LAC,practiceSquad,Junior Colson,4431212,LB,25,24.0,3.0,Michigan,Mirebalais,,Prac
 LAC,practiceSquad,Kaiir Elam,4567399,CB,29,25.0,5.0,Florida,Riviera Beach,FL,Practice Squad,
 LAC,practiceSquad,Amar Johnson,4878878,RB,35,23.0,1.0,South Dakota State,O' Fallon,MO,Practice Squad,
 LAC,practiceSquad,Josh Kaltenberger,4430114,C,68,25.0,1.0,Maryland,Pittsburgh,PA,Practice Squad,
+LAC,practiceSquad,Jaleel McLaughlin,4722893,RB,42,26.0,,Youngstown State,Marshville,NC,Practice Squad,
 LAC,practiceSquad,Tejhaun Palmer,4875912,WR,,26.0,1.0,UAB,Milwaukee,WI,Practice Squad,
 LAC,practiceSquad,Laekin Vakalahi,5211218,OT,78,23.0,1.0,,Brisbane,ACT,Practice Squad,
 LAC,practiceSquad,Theo Wease Jr.,4426535,WR,82,25.0,1.0,Missouri,Allen,TX,Practice Squad,
@@ -1498,11 +1496,13 @@ LAR,defense,Kamren Kinchens,4596363,S,5,24.0,3.0,Miami,Miami,FL,Active,
 LAR,defense,Quentin Lake,4249128,S,37,27.0,5.0,UCLA,Irvine,CA,Active,
 LAR,defense,Cam Lampkin,4427752,CB,21,25.0,1.0,Washington State,Mesquite,TX,Active,
 LAR,defense,Nate Landman,4243181,LB,53,28.0,5.0,Colorado,Danville,CA,Active,
+LAR,defense,David Long Jr.,4046536,CB,22,28.0,4.0,Michigan,Los Angeles,CA,Active,
 LAR,defense,Jaylen McCollough,4427120,S,2,26.0,3.0,Tennessee,Austell,GA,Active,
 LAR,defense,Trent McDuffie,4426405,CB,22,26.0,5.0,Washington,Westminster,CA,Active,
 LAR,defense,Larrell Murchison,4240123,DE,52,29.0,7.0,NC State,Elizabethtown,NC,Active,
 LAR,defense,Darryl Peterson III,4598574,LB,59,23.0,0.0,Wisconsin,Akron,OH,Active,
 LAR,defense,Maximus Pulley,5082391,S,36,24.0,0.0,Wofford,Fort Worth,TX,Active,
+LAR,defense,Jon Rhattigan,4258485,LB,58,27.0,6.0,Army,Naperville,IL,Active,
 LAR,defense,Omar Speights,4428550,LB,48,25.0,3.0,LSU,Philadelphia,PA,Active,Out
 LAR,defense,Josaiah Stewart,4682983,LB,10,23.0,2.0,Michigan,Bronx,NY,Active,
 LAR,defense,Grant Stuard,4240255,LB,44,28.0,6.0,Houston,Conroe,TX,Active,
@@ -1542,11 +1542,9 @@ LAR,practiceSquad,Zach Horton,4877824,TE,,24.0,1.0,Indiana,Roanoke,VA,Practice S
 LAR,practiceSquad,Tanner Ingle,4361651,S,34,27.0,1.0,NC State,Orlando,FL,Practice Squad,
 LAR,practiceSquad,Brandon Johnson,4594338,CB,31,23.0,1.0,Oregon,Newton,NC,Practice Squad,
 LAR,practiceSquad,Eric Kendricks,2510863,LB,54,34.0,11.0,UCLA,Fresno,CA,Practice Squad,
-LAR,practiceSquad,David Long Jr.,4046536,CB,22,28.0,4.0,Michigan,Los Angeles,CA,Practice Squad,
 LAR,practiceSquad,Jaxson Moi,4791223,DT,98,22.0,0.0,Tennessee,Oceanside,CA,Practice Squad,
 LAR,practiceSquad,Michael Niese,4051353,C,,28.0,,Temple,Chesterfield,MO,Practice Squad,
 LAR,practiceSquad,Bill Norton,4426401,DT,93,26.0,1.0,Texas,Memphis,TN,Practice Squad,
-LAR,practiceSquad,Jon Rhattigan,4258485,LB,58,27.0,6.0,Army,Naperville,IL,Practice Squad,
 LAR,practiceSquad,Tyler Scott,4565908,WR,82,25.0,3.0,Cincinnati,Norton,OH,Practice Squad,
 LAR,practiceSquad,Dan Villari,4608858,TE,38,24.0,0.0,Syracuse,Massapequa,NY,Practice Squad,Out
 LAR,practiceSquad,Jordan Waters,4428803,RB,32,25.0,1.0,NC State,Fairmont,NC,Practice Squad,
@@ -1572,13 +1570,14 @@ MIA,offense,Jalen Reagor,4241802,WR,88,27.0,7.0,TCU,Waxahachie,TX,Active,
 MIA,offense,Jonah Savaiinaea,4819257,G,71,22.0,2.0,Arizona,Tafuna,,Active,
 MIA,offense,Jalen Tolbert,4249417,WR,1,27.0,5.0,South Alabama,Mobile,AL,Active,
 MIA,offense,Caedan Wallace,4426446,OT,77,26.0,3.0,Penn State,Robbinsville,NJ,Active,
-MIA,offense,Malik Willis,4242512,QB,2,27.0,5.0,Liberty,Atlanta,GA,Active,
+MIA,offense,Carlos Washington Jr.,4248425,RB,26,27.0,0.0,SE Louisiana,Clinton,MD,Active,
 MIA,offense,Jaylen Wright,4682745,RB,5,23.0,3.0,Tennessee,Durham,NC,Active,
 MIA,defense,Liam Anderson,4368056,LB,50,26.0,1.0,Holy Cross,Flanders,NJ,Active,
 MIA,defense,Zayne Anderson,3932335,S,23,29.0,4.0,BYU,Stansbury Park,UT,Active,Questionable
 MIA,defense,Darrell Baker Jr.,4036660,CB,22,28.0,4.0,Georgia Southern,Hephzibah,GA,Active,
 MIA,defense,JuJu Brents,4360488,CB,8,26.0,4.0,Kansas State,Indianapolis,IN,Active,
 MIA,defense,Jordyn Brooks,4043130,LB,20,29.0,7.0,Texas Tech,Houston,TX,Active,
+MIA,defense,Major Burns,4429036,S,43,24.0,1.0,LSU,Baton Rouge,LA,Active,
 MIA,defense,Keith Cooper Jr.,4712462,DT,97,23.0,1.0,Houston,Dickinson,TX,Active,
 MIA,defense,Marcellas Dial Jr.,4875079,CB,24,26.0,3.0,South Carolina,Woodruff,SC,Active,
 MIA,defense,Willie Gay Jr.,4259804,LB,40,28.0,7.0,Mississippi State,Starkville,MS,Active,
@@ -1614,10 +1613,10 @@ MIA,injuredReserveOrOut,Zach Sieler,3057956,DT,92,31.0,9.0,Ferris State,Pinckney
 MIA,injuredReserveOrOut,Seydou Traore,4714379,TE,83,24.0,0.0,Mississippi State,London,,Day-To-Day,Injured Reserve
 MIA,injuredReserveOrOut,Cole Turner,4361438,TE,87,26.0,3.0,Nevada,Clackamas,OR,Day-To-Day,Injured Reserve
 MIA,injuredReserveOrOut,Malik Washington,4569603,WR,6,25.0,3.0,Virginia,Lawrenceville,GA,Day-To-Day,Injured Reserve
+MIA,injuredReserveOrOut,Malik Willis,4242512,QB,2,27.0,5.0,Liberty,Atlanta,GA,Day-To-Day,Questionable
 MIA,practiceSquad,Gottlieb Ayedze,5145719,OT,72,26.0,1.0,Maryland,Germantown,MD,Practice Squad,
 MIA,practiceSquad,Ethan Bonner,4360746,CB,27,27.0,3.0,Stanford,The Woodlands,TX,Practice Squad,
 MIA,practiceSquad,Brady Boyd,4594319,WR,,24.0,0.0,Utah State,Southlake,TX,Practice Squad,
-MIA,practiceSquad,Major Burns,4429036,S,43,24.0,1.0,LSU,Baton Rouge,LA,Practice Squad,
 MIA,practiceSquad,Matthew Butler,4242457,DT,91,27.0,4.0,Tennessee,Raleigh,NC,Practice Squad,
 MIA,practiceSquad,DJ Campbell,5081977,G,63,23.0,0.0,Texas,Arlington,TX,Practice Squad,
 MIA,practiceSquad,James Ester,4429576,G,65,25.0,1.0,Northern Illinois,Detroit,MI,Practice Squad,
@@ -1627,7 +1626,6 @@ MIA,practiceSquad,Jamon Johnson,4569680,LB,,25.0,1.0,Kentucky,Hyattsville,MD,Pra
 MIA,practiceSquad,Will Sheppard,4608679,WR,,24.0,1.0,Colorado,Madisonville,LA,Practice Squad,
 MIA,practiceSquad,Tyrique Stevenson Sr.,4426374,CB,29,26.0,,Miami,Miami,FL,Practice Squad,
 MIA,practiceSquad,Junior Tafuna,4695607,DT,,25.0,1.0,Utah,Taylorsville,UT,Practice Squad,
-MIA,practiceSquad,Carlos Washington Jr.,4248425,RB,26,27.0,0.0,SE Louisiana,Clinton,MD,Practice Squad,
 MIA,practiceSquad,Tre Watson,4685784,TE,,24.0,1.0,Texas A&M,Rio Rancho,NM,Practice Squad,
 MIN,offense,Jordan Addison,4429205,WR,3,24.0,4.0,USC,Frederick,MD,Active,
 MIN,offense,Blake Brandel,3930270,C,64,29.0,6.0,Oregon State,Milwaukie,OR,Active,
@@ -1656,6 +1654,7 @@ MIN,offense,Carson Wentz,2573079,QB,11,33.0,11.0,North Dakota State,Bismarck,ND,
 MIN,offense,Cody White,4241983,WR,14,28.0,5.0,Michigan State,Novi,MI,Active,
 MIN,offense,Ben Yurosek,4433959,TE,85,24.0,2.0,Georgia,Bakersfield,CA,Active,
 MIN,defense,Caleb Banks,4602019,DT,95,23.0,0.0,Florida,Detroit,MI,Active,
+MIN,defense,Keshawn Banks,4361508,DE,57,26.0,1.0,San Diego State,Rio Rancho,NM,Active,
 MIN,defense,Blake Cashman,3728281,LB,51,30.0,8.0,Minnesota,Eden Prairie,MN,Active,
 MIN,defense,Chaz Chambliss,4431520,LB,32,24.0,2.0,Georgia,Carrollton,GA,Active,
 MIN,defense,Charles Demmings,5091793,CB,20,23.0,0.0,Stephen F. Austin,Mesquite,TX,Active,
@@ -1696,7 +1695,6 @@ MIN,injuredReserveOrOut,Bo Richter,4875564,LB,98,26.0,3.0,Air Force,Naperville,I
 MIN,injuredReserveOrOut,Nick Samac,4428421,C,62,25.0,3.0,Michigan State,Mentor,OH,Day-To-Day,Injured Reserve
 MIN,injuredReserveOrOut,Andrew Van Ginkel,3133487,LB,43,31.0,8.0,Wisconsin,Rock Valley,IA,Day-To-Day,Injured Reserve
 MIN,practiceSquad,Da'Veawn Armstead,4705513,CB,38,24.0,0.0,North Texas,Baton Rouge,LA,Practice Squad,
-MIN,practiceSquad,Keshawn Banks,4361508,DE,,26.0,1.0,San Diego State,Rio Rancho,NM,Practice Squad,
 MIN,practiceSquad,Damon Bankston,4876378,RB,,23.0,,New Mexico,Katy,TX,Practice Squad,
 MIN,practiceSquad,Maceo Beard-Aigret,5452151,DB,,26.0,0.0,,Paris,,Practice Squad,
 MIN,practiceSquad,Odell Beckham Jr.,16733,WR,9,34.0,11.0,LSU,New Orleans,LA,Practice Squad,
@@ -1801,6 +1799,7 @@ NO,offense,Juwan Johnson,3929645,TE,83,30.0,7.0,Oregon,Glassboro,NJ,Active,
 NO,offense,Alvin Kamara,3054850,RB,41,31.0,10.0,Tennessee,Norcross,GA,Active,
 NO,offense,Bryce Lance,4879276,WR,18,24.0,0.0,North Dakota State,Marshall,MN,Active,
 NO,offense,Erik McCoy,3917331,C,78,29.0,8.0,Texas A&M,Lufkin,TX,Active,
+NO,offense,Jalen Moreno-Cropper,4426990,WR,85,25.0,1.0,Fresno State,Parlier,CA,Active,
 NO,offense,Mason Murphy,4682479,OT,74,24.0,0.0,Auburn,Riverside,CA,Active,
 NO,offense,Chris Olave,4361370,WR,12,26.0,5.0,Ohio State,San Ysidro,CA,Active,
 NO,offense,Spencer Rattler,4426339,QB,2,26.0,3.0,South Carolina,Phoenix,AZ,Active,
@@ -1859,7 +1858,6 @@ NO,practiceSquad,Jaydon Blue,4685279,RB,24,22.0,2.0,Texas,Houston,TX,Practice Sq
 NO,practiceSquad,Tanner Brown,4696736,PK,46,26.0,1.0,Oklahoma State,Saugus,CA,Practice Squad,
 NO,practiceSquad,Fadil Diggs,4429073,DE,40,25.0,1.0,Syracuse,East Camden,NJ,Practice Squad,
 NO,practiceSquad,Alan Herron,5164879,OT,70,23.0,0.0,Maryland,Westmoreland,,Practice Squad,
-NO,practiceSquad,Jalen Moreno-Cropper,4426990,WR,85,25.0,1.0,Fresno State,Parlier,CA,Practice Squad,
 NO,practiceSquad,Patrick Murtagh,5209791,TE,,26.0,0.0,,Gold Coast,QLD,Practice Squad,
 NO,practiceSquad,David Ojabo,4426507,DE,,26.0,5.0,Michigan,Port Harcourt,,Practice Squad,
 NO,practiceSquad,Jayden Price,4383391,CB,38,26.0,1.0,North Dakota State,Derby,KS,Practice Squad,
@@ -1923,6 +1921,7 @@ NYG,defense,Dawuane Smoot,3042476,LB,96,31.0,10.0,Illinois,Groveport,OH,Active,
 NYG,defense,Kayvon Thibodeaux,4426326,LB,5,26.0,5.0,Oregon,Los Angeles,CA,Active,
 NYG,defense,Ar'Darius Washington,4362492,S,24,27.0,5.0,TCU,Shreveport,LA,Active,
 NYG,specialTeam,Ben Mann,4883114,LS,58,24.0,0.0,Boston College,Lancaster,PA,Active,
+NYG,specialTeam,Ben Sauls,4566158,PK,30,25.0,1.0,Pittsburgh,Tipp City,OH,Active,
 NYG,specialTeam,Jordan Stout,4260224,P,15,28.0,5.0,Penn State,Cedar Bluff,VA,Active,
 NYG,specialTeam,Dominic Zvada,5082424,PK,34,23.0,0.0,Michigan,Chandler,AZ,Active,
 NYG,injuredReserveOrOut,Calvin Austin III,4243389,WR,82,27.0,5.0,Memphis,Memphis,TN,Day-To-Day,Injured Reserve
@@ -1950,7 +1949,6 @@ NYG,practiceSquad,Charlie Jones,4257188,WR,89,28.0,5.0,Purdue,Deerfield,IL,Pract
 NYG,practiceSquad,Chandler Martin,4695086,LB,55,24.0,1.0,Memphis,Lithonia,GA,Practice Squad,
 NYG,practiceSquad,Nikko Reed,4691043,CB,35,23.0,2.0,Oregon,Oakland,CA,Practice Squad,
 NYG,practiceSquad,Jaden Robinson,4374032,CB,33,26.0,1.0,Oregon State,Auburn,WA,Practice Squad,
-NYG,practiceSquad,Ben Sauls,4566158,PK,30,25.0,1.0,Pittsburgh,Tipp City,OH,Practice Squad,
 NYG,practiceSquad,Ryan Schernecke,5344428,OT,70,23.0,0.0,Kutztown,Hatboro,PA,Practice Squad,
 NYG,practiceSquad,Geno VanDeMark,4875981,OL,69,24.0,0.0,Alabama,Lodi,NJ,Practice Squad,
 NYG,practiceSquad,LaJohntay Wester,4690143,WR,,24.0,2.0,Colorado,Palmetto,FL,Practice Squad,Out
@@ -2151,6 +2149,7 @@ PIT,defense,Cameron Heyward,13977,DT,97,37.0,16.0,Ohio State,Suwanee,GA,Active,
 PIT,defense,Alex Highsmith,4037333,LB,56,29.0,7.0,Charlotte,Wilmington,NC,Active,
 PIT,defense,Cole Holcomb,3116689,LB,55,30.0,8.0,North Carolina,New Smyrna Beach,FL,Active,
 PIT,defense,Kevin Jobity Jr.,5084849,DT,92,23.0,0.0,Syracuse,Buffalo,NY,Active,
+PIT,defense,Marte Mapu,4248899,LB,48,27.0,4.0,Sacramento State,Hawthorne,CA,Active,
 PIT,defense,Sean Murphy-Bunting,3932886,CB,27,29.0,7.0,Central Michigan,Macomb,MI,Active,Out
 PIT,defense,Esezi Otomewo,4240759,DT,93,27.0,4.0,Minnesota,Indianapolis,IN,Active,
 PIT,defense,Patrick Queen,4242207,LB,6,27.0,7.0,LSU,Ventress,LA,Active,
@@ -2163,6 +2162,7 @@ PIT,defense,Robert Spears-Jennings,4820584,S,28,22.0,0.0,Oklahoma,Broken Arrow,O
 PIT,defense,T.J. Watt,3045282,LB,90,32.0,10.0,Wisconsin,Pewaukee,WI,Active,
 PIT,defense,Payton Wilson,4361652,LB,41,26.0,3.0,NC State,Hillsborough,NC,Active,
 PIT,defense,Jacoby Windmon,4428909,LB,53,25.0,2.0,Michigan State,New Orleans,LA,Active,
+PIT,specialTeam,Michael Badgley,3123052,PK,32,31.0,7.0,Miami,Summit,NJ,Active,
 PIT,specialTeam,Chris Boswell,17372,PK,9,35.0,12.0,Rice,Keller,TX,Active,Questionable
 PIT,specialTeam,Cameron Johnston,3051397,P,19,34.0,9.0,Ohio State,Geelong,VIC,Active,
 PIT,specialTeam,Christian Kuntz,2978524,LS,46,32.0,6.0,Duquesne,Pittsburgh,PA,Active,
@@ -2177,7 +2177,6 @@ PIT,injuredReserveOrOut,Donte Kent,4608004,CB,34,25.0,2.0,Central Michigan,Harri
 PIT,injuredReserveOrOut,Logan Lee,4569474,DT,91,26.0,3.0,Iowa,Orion,IL,Day-To-Day,Injured Reserve
 PIT,injuredReserveOrOut,Mason McCormick,4368304,G,66,26.0,3.0,South Dakota State,Sioux Falls,SD,Day-To-Day,Injured Reserve
 PIT,injuredReserveOrOut,Ben Skowronek,4035656,WR,15,29.0,6.0,Notre Dame,Fort Wayne,IN,Day-To-Day,Injured Reserve
-PIT,practiceSquad,Michael Badgley,3123052,PK,32,31.0,7.0,Miami,Summit,NJ,Practice Squad,
 PIT,practiceSquad,Kyler Baugh,4573443,DT,65,25.0,1.0,Minnesota,Talihina,OK,Practice Squad,
 PIT,practiceSquad,AJ Finley,4427190,S,,25.0,4.0,Ole Miss,Mobile,AL,Practice Squad,
 PIT,practiceSquad,Art Green,4689674,CB,,26.0,3.0,Houston,Chesterfield,MO,Practice Squad,
@@ -2186,7 +2185,6 @@ PIT,practiceSquad,KJ Henry,4360308,LB,57,27.0,3.0,Clemson,Winston-Salem,NC,Pract
 PIT,practiceSquad,Isaiah Hodgins,4242540,WR,,28.0,5.0,Oregon State,Oakley,CA,Practice Squad,
 PIT,practiceSquad,Brandon Johnson,4035198,WR,89,28.0,3.0,UCF,Fort Lauderdale,FL,Practice Squad,
 PIT,practiceSquad,Steven Jones,4373830,G,79,26.0,1.0,Oregon,Temecula,CA,Practice Squad,
-PIT,practiceSquad,Marte Mapu,4248899,LB,,27.0,4.0,Sacramento State,Hawthorne,CA,Practice Squad,
 PIT,practiceSquad,Lake McRee,4566198,TE,81,24.0,0.0,USC,Austin,TX,Practice Squad,
 PIT,practiceSquad,Elandon Roberts,2987743,LB,50,32.0,10.0,Houston,Port Arthur,TX,Practice Squad,
 PIT,practiceSquad,Darius Rush,4362858,CB,,26.0,3.0,South Carolina,Kingstree,SC,Practice Squad,
@@ -2444,7 +2442,6 @@ TEN,offense,Michael Carter,4240657,RB,35,27.0,5.0,North Carolina,Navarre,FL,Acti
 TEN,offense,Julius Chestnut,4367567,RB,36,26.0,5.0,Sacred Heart,Bowie,MD,Active,
 TEN,offense,Pat Coogan,4596542,C,79,24.0,0.0,Indiana,Palos Heights,IL,Active,
 TEN,offense,Brandon Crenshaw-Dickson,4426987,OT,78,25.0,2.0,Florida,Inglewood,CA,Active,
-TEN,offense,Garrett Dellinger,4431252,G,71,24.0,1.0,LSU,Clarkston,MI,Active,
 TEN,offense,Chimere Dike,4431268,WR,17,24.0,2.0,Florida,Waukesha,WI,Active,Injured Reserve
 TEN,offense,Kylen Granson,4039160,TE,86,28.0,6.0,SMU,Austin,TX,Active,
 TEN,offense,Gunnar Helm,4686728,TE,84,24.0,2.0,Texas,Englewood,CO,Active,
@@ -2454,6 +2451,7 @@ TEN,offense,Atonio Mafi,4367202,G,70,26.0,2.0,UCLA,Shoreview,CA,Active,
 TEN,offense,David Martin-Robinson,4360978,TE,88,26.0,3.0,Temple,Landisville,PA,Active,
 TEN,offense,Dan Moore Jr.,4240920,OT,75,28.0,6.0,Texas A&M,Beaumont,TX,Active,
 TEN,offense,Kalel Mullings,4429121,RB,31,24.0,2.0,Michigan,West Roxbury,MA,Active,
+TEN,offense,K.J. Osborn,3916566,WR,85,29.0,6.0,Miami,Ypsilanti,MI,Active,
 TEN,offense,Tony Pollard,3916148,RB,20,29.0,8.0,Memphis,Memphis,TN,Active,
 TEN,offense,Xavier Restrepo,4431353,WR,87,24.0,1.0,Miami,Coconut Creek,FL,Active,
 TEN,offense,Calvin Ridley,3925357,WR,0,31.0,8.0,Alabama,Fort Lauderdale,FL,Active,
@@ -2512,7 +2510,6 @@ TEN,practiceSquad,Jalen McMurray,4683455,CB,16,23.0,0.0,Tennessee,Upper Marlboro
 TEN,practiceSquad,Rasheed Miller,4568699,OT,62,25.0,0.0,Louisville,Lake Wales,FL,Practice Squad,
 TEN,practiceSquad,Tyren Montgomery,5103197,WR,19,25.0,0.0,John Carroll,Spring,TX,Practice Squad,
 TEN,practiceSquad,Drew Moss,4879480,G,67,23.0,2.0,Colorado State,Richardson,TX,Practice Squad,
-TEN,practiceSquad,K.J. Osborn,3916566,WR,85,29.0,6.0,Miami,Ypsilanti,MI,Practice Squad,
 TEN,practiceSquad,James Proche II,3916204,WR,80,30.0,7.0,SMU,Dallas,TX,Practice Squad,
 TEN,practiceSquad,Jakob Robinson,4612272,CB,,26.0,2.0,BYU,Orem,UT,Practice Squad,
 TEN,practiceSquad,Chris Smith,4367835,DT,94,27.0,0.0,Notre Dame,Detroit,MI,Practice Squad,
@@ -2521,7 +2518,7 @@ TEN,practiceSquad,Jamari Thrash,4428678,WR,,25.0,3.0,Louisville,LaGrange,GA,Prac
 TEN,practiceSquad,Joel Wilson,4362570,TE,83,26.0,1.0,Central Michigan,Petoskey,MI,Practice Squad,
 WSH,offense,Nick Allegretti,3115922,G,67,30.0,8.0,Illinois,Frankfort,IL,Active,
 WSH,offense,John Bates,4048228,TE,87,29.0,6.0,Boise State,Lebanon,OR,Active,
-WSH,offense,Dyami Brown,4361577,WR,6,27.0,6.0,North Carolina,Charlotte,NC,Active,Injured Reserve
+WSH,offense,Jaden Bradley,4683111,WR,86,23.0,0.0,UNLV,Fayetteville,NC,Active,
 WSH,offense,Treylon Burks,4567156,WR,13,26.0,5.0,Arkansas,Warren,AR,Active,
 WSH,offense,Brandon Coleman,4685030,G,74,26.0,3.0,TCU,Denton,TX,Active,
 WSH,offense,Josh Conerly Jr.,4685326,OT,72,23.0,2.0,Oregon,Seattle,WA,Active,
@@ -2553,6 +2550,7 @@ WSH,defense,Percy Butler,4363097,S,35,26.0,5.0,Louisiana,Plaquemine,LA,Active,
 WSH,defense,K'Lavon Chaisson,4242205,LB,45,27.0,7.0,LSU,Houston,TX,Active,
 WSH,defense,Nick Cross,4426403,S,25,25.0,5.0,Maryland,Bowie,MD,Active,
 WSH,defense,Rasul Douglas,3943270,CB,29,31.0,9.0,West Virginia,East Orange,NJ,Active,
+WSH,defense,Daniel Ekuale,3052059,DT,93,32.0,7.0,Washington State,Pago Pago,,Active,
 WSH,defense,Javontae Jean-Baptiste,4361357,LB,41,26.0,3.0,Notre Dame,Spring Valley,NY,Active,Injured Reserve
 WSH,defense,Joshua Josephs,5081392,LB,48,23.0,0.0,Tennessee,Kennesaw,GA,Active,
 WSH,defense,Austin Keys,4429185,LB,57,24.0,3.0,Auburn,Taylorsville,MS,Active,
@@ -2575,6 +2573,7 @@ WSH,defense,Deatrich Wise Jr.,2980080,DE,91,32.0,9.0,Arkansas,Carrollton,TX,Acti
 WSH,specialTeam,Tyler Ott,17378,LS,69,34.0,12.0,Harvard,Tulsa,OK,Active,
 WSH,specialTeam,Drew Stevens,5081335,PK,19,23.0,0.0,Iowa,North Augusta,SC,Active,
 WSH,specialTeam,Tress Way,16166,P,10,36.0,13.0,Oklahoma,Tulsa,OK,Active,
+WSH,injuredReserveOrOut,Dyami Brown,4361577,WR,6,27.0,6.0,North Carolina,Charlotte,NC,Day-To-Day,Injured Reserve
 WSH,injuredReserveOrOut,Leo Chenal,4426901,LB,54,26.0,5.0,Wisconsin,Grantsburg,WI,Day-To-Day,Injured Reserve
 WSH,injuredReserveOrOut,Ale Kaho,4361090,LB,51,26.0,2.0,UCLA,Reno,NV,Day-To-Day,Injured Reserve
 WSH,injuredReserveOrOut,Javon Kinlaw,4259491,DT,99,29.0,7.0,South Carolina,Charleston,SC,Day-To-Day,Injured Reserve
@@ -2585,10 +2584,8 @@ WSH,injuredReserveOrOut,Daron Payne,3925354,DT,94,29.0,9.0,Alabama,Birmingham,AL
 WSH,injuredReserveOrOut,Laremy Tunsil,3051890,OT,78,32.0,11.0,Ole Miss,Lake City,FL,Day-To-Day,Injured Reserve
 WSH,practiceSquad,Brandon Aiyuk,4360438,WR,,28.0,6.0,Arizona State,Rocklin,CA,Practice Squad,
 WSH,practiceSquad,Ricky Barber,4428343,DT,50,25.0,1.0,UCF,Louisville,KY,Practice Squad,
-WSH,practiceSquad,Jaden Bradley,4683111,WR,86,23.0,0.0,UNLV,Fayetteville,NC,Practice Squad,
 WSH,practiceSquad,Byron Cowart,3916922,DT,55,30.0,6.0,Maryland,Seffner,FL,Practice Squad,
 WSH,practiceSquad,Fred Davis II,4686092,CB,38,24.0,0.0,Northwestern,Jacksonville,FL,Practice Squad,
-WSH,practiceSquad,Daniel Ekuale,3052059,DT,,32.0,7.0,Washington State,Pago Pago,,Practice Squad,
 WSH,practiceSquad,Julian Good-Jones,3917949,G,61,29.0,2.0,Iowa State,Cedar Rapids,IA,Practice Squad,
 WSH,practiceSquad,Sam Hartman,4361994,QB,15,27.0,1.0,Notre Dame,Charlotte,NC,Practice Squad,
 WSH,practiceSquad,Malik Heath,4689334,WR,84,26.0,4.0,Ole Miss,Jackson,MS,Practice Squad,
