@@ -1,0 +1,159 @@
+name: NFL data pulls
+
+# Runs the free data pulls on GitHub instead of through Firecrawl.
+# Small files (ESPN scoreboard, injuries, rosters, weather, player profiles, high school) are
+# committed to the `nfl-data` branch. The big processed tables are attached to the
+# `nfl-data-latest` release as nfl-processed.tar.gz.
+
+on:
+  schedule:
+    - cron: "0 15 * * 1,2,4,6"   # Mon, Tue, Thu, Sat 10 AM ET
+    - cron: "30 15 * * 0"        # Sun 10:30 AM ET (injury final + kickoff weather)
+  workflow_dispatch:
+    inputs:
+      hs_max:
+        description: "High school pages to pull this run (0 skips)"
+        default: "300"
+      grade_week:
+        description: "Week to grade player profiles against (blank skips)"
+        default: ""
+      full_refresh:
+        description: "Run the full refresh (games, grades, matchups, trait match)"
+        type: boolean
+        default: true
+  push:
+    branches: [claude/project-thread-p6sblv]
+    paths: [".github/workflows/nfl-data.yml", "nfl-edge/src/free_pulls.py", "nfl-edge/src/fetch_all.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nfl-data
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    defaults:
+      run:
+        working-directory: nfl-edge
+    env:
+      SEASON: "2026"
+      HS_MAX: ${{ github.event.inputs.hs_max || '300' }}
+      GRADE_WEEK: ${{ github.event.inputs.grade_week || '' }}
+      FULL: ${{ github.event.inputs.full_refresh || 'true' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore saved small files (nfl-data branch)
+        id: store
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: nfl-data
+          path: store
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: nfl-edge/requirements.txt
+
+      - run: pip install -r requirements.txt markdownify
+
+      - name: Restore raw and processed data
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            nfl-edge/data/raw
+            nfl-edge/data/processed
+          key: nfl-data-${{ github.run_id }}
+          restore-keys: nfl-data-
+
+      - name: Put saved files in place
+        run: |
+          mkdir -p data/profiles results/profiles
+          if [ -d ../store/data/profiles ]; then cp -r ../store/data/profiles/. data/profiles/; fi
+          if [ ! -f data/profiles/background.csv ]; then cp seed/background.csv data/profiles/; fi
+
+      - name: First-time build (no cached data)
+        if: hashFiles('nfl-edge/data/processed/madden_ratings.parquet') == ''
+        run: |
+          python3 src/fetch_data.py
+          python3 src/fetch_all.py | tail -3
+          python3 src/madden.py || echo "madden build failed"
+
+      - name: Refresh games, grades, matchups, trait match
+        if: env.FULL == 'true'
+        run: bash src/refresh.sh
+
+      - name: Save raw and processed data cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            nfl-edge/data/raw
+            nfl-edge/data/processed
+          key: nfl-data-${{ github.run_id }}
+
+      - name: ESPN scoreboard, injuries, rosters
+        continue-on-error: true
+        run: python3 src/free_pulls.py espn
+
+      - name: Kickoff weather
+        continue-on-error: true
+        run: python3 src/free_pulls.py weather
+
+      - name: Player profiles (check, and grade if asked)
+        continue-on-error: true
+        run: |
+          python3 src/profiles.py fetch $SEASON
+          python3 src/profiles.py check $SEASON
+          if [ -n "$GRADE_WEEK" ]; then
+            python3 src/profiles.py grade $SEASON $GRADE_WEEK
+            python3 src/profiles.py changes $SEASON $GRADE_WEEK
+          fi
+
+      - name: High school backgrounds (Wikipedia)
+        if: env.HS_MAX != '0'
+        continue-on-error: true
+        run: python3 src/free_pulls.py hs $SEASON $HS_MAX
+
+      - name: Commit small files to nfl-data branch
+        if: always()
+        run: |
+          cd ..
+          rm -rf out && mkdir -p out/data out/results
+          cp -r nfl-edge/data/live out/data/ 2>/dev/null || true
+          cp -r nfl-edge/data/profiles out/data/ 2>/dev/null || true
+          cp -r nfl-edge/results/profiles out/results/ 2>/dev/null || true
+          find out -name '*.jsonl' -delete
+          cd out
+          git init -q -b nfl-data
+          git config user.name "nfl-data bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q --depth 1 origin nfl-data; then git reset -q --soft FETCH_HEAD; fi
+          cat > README.md <<EOF
+          Output of the NFL data pulls job (.github/workflows/nfl-data.yml). Last run: $(date -u +"%Y-%m-%d %H:%M UTC").
+          - data/live: ESPN scoreboard, injuries, rosters, kickoff weather
+          - data/profiles: weekly player profiles, changes, grades, background.csv (high school)
+          - results/profiles: check and grade reports
+          Big processed tables: release nfl-data-latest, asset nfl-processed.tar.gz
+          EOF
+          git add -A
+          git commit -q -m "Data pull $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
+          git push -q origin HEAD:nfl-data
+
+      - name: Upload processed tables to release
+        if: env.FULL == 'true'
+        continue-on-error: true
+        run: |
+          tar czf /tmp/nfl-processed.tar.gz -C data processed
+          ls -lh /tmp/nfl-processed.tar.gz
+          gh release view nfl-data-latest >/dev/null 2>&1 || \
+            gh release create nfl-data-latest --title "NFL data (latest)" --notes "Rebuilt by the NFL data pulls job." --target master
+          gh release upload nfl-data-latest /tmp/nfl-processed.tar.gz --clobber

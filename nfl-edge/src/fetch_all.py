@@ -7,6 +7,7 @@ Sets and the seasons they cover:
                              broken tackles, yards before/after contact, missed tackles
   injuries            2009+  weekly injury report and practice status
   ftn_charting        2022+  per-play charting (play action, blitz, motion, etc.)
+  ngs                 2016+  Next Gen Stats: time to throw, separation, rushing over expected
   players             all    birth date, position, height, weight, draft, rookie season
   pbp                 1999+  play by play (reduced to per-player situational splits elsewhere)
 """
@@ -19,6 +20,8 @@ B = "https://github.com/nflverse/nflverse-data/releases/download"
 LAST = 2026
 
 JOBS = [("players", f"{B}/players/players.csv", "players.csv")]
+# Next Gen Stats (2016+, one file per kind, updated weekly): time to throw, separation, rush over expected
+JOBS += [("ngs", f"{B}/nextgen_stats/ngs_{k}.parquet", f"ngs_{k}.parquet") for k in ["passing", "receiving", "rushing"]]
 for s in range(1999, LAST + 1):
     JOBS.append(("stats_player", f"{B}/stats_player/stats_player_week_{s}.csv", f"{s}.csv"))
     JOBS.append(("pbp", f"{B}/pbp/play_by_play_{s}.parquet", f"{s}.parquet"))
@@ -38,7 +41,7 @@ def get(job):
     d = os.path.join(RAW, folder)
     os.makedirs(d, exist_ok=True)
     path = os.path.join(d, name)
-    if os.path.exists(path) and os.path.getsize(path) > 0 and "2026" not in name:
+    if os.path.exists(path) and os.path.getsize(path) > 0 and "2026" not in name and folder != "ngs":
         return f"have {folder}/{name}"
     try:
         urllib.request.urlretrieve(url, path)
