@@ -1,5 +1,5 @@
 #!/bin/bash
-cd /home/user/BrightLight/nfl-edge
+cd "$(dirname "$0")/.." || exit 1
 set -x
 date
 python3 -c "import sys; sys.path.insert(0,'src'); import fetch_data; fetch_data.fetch_games()" || exit 1
