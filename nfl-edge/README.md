@@ -56,3 +56,29 @@ per-team passing numbers per game. Raw data is not committed; the scripts rebuil
 - Game matches: `python src/find_matches.py SF NYG 2026-12-06` lists every past trip
   that matches an upcoming game, layer by layer, one game per row. Examples in
   [results/matches](results/matches).
+
+## Weekly player profile tracker
+
+Every rostered player (about 2,400 a week, practice squad and IR included) gets a profile row
+each week, sorted into 13 brackets: identity, body, background (high school, birthplace,
+college path, JUCO, nickname, throwing hand), honors (career AV, Pro Bowls, All-Pro, awards,
+last transaction), career, contract (APY, guarantees, contract year, cap share), roster status,
+health (injury report and practice), depth chart slot and rank, usage (snap share, targets,
+carries), production (last line, season best and worst), team (last QB, coach, record) and game
+(opponent, home/away, kickoff, roof, surface, rest, spread, total).
+
+- `python3 src/profiles.py all 2026` builds every week, marks changes week to week
+  (`results/profiles/CHANGES_*.md`) and grades each played week (`results/profiles/GRADE_*.md`).
+  Each game is placed among the player's own games ("3rd of 13"), never against an average,
+  and every change that came into the week is listed with how that player came out.
+- `python3 src/profiles.py check 2026` during the week: profiles everyone as of today and
+  marks what moved since the last check (`results/profiles/CHECK_<date>.md`).
+- `python3 src/profiles.py player 2026 Travis Kelce` prints one player's card with every
+  field's history through the season.
+- High school and the rest of the background bracket come from each player's Pro Football
+  Reference page through a Firecrawl batch job: `src/background.py queue` lists who is
+  missing, `src/background.py parse EXPORT.jsonl` adds an export to
+  `data/profiles/background.csv`.
+- `python3 -I src/background_study.py 2020 2026` checks background traits against games
+  (homecoming games, cold games by home climate, JUCO path, stayed home vs left home):
+  [results/profiles/BACKGROUND_STUDY.md](results/profiles/BACKGROUND_STUDY.md).
