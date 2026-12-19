@@ -23,7 +23,7 @@ on:
         default: true
   push:
     branches: [claude/project-thread-p6sblv]
-    paths: [".github/workflows/nfl-data.yml", "nfl-edge/src/free_pulls.py"]
+    paths: [".github/workflows/nfl-data.yml", "nfl-edge/src/free_pulls.py", "nfl-edge/src/fetch_all.py"]
 
 permissions:
   contents: write
