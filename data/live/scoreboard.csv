@@ -1,0 +1,17 @@
+espn_id,kickoff_utc,status,away,home,away_score,home_score,venue,city,state,indoor,espn_weather,espn_temp,spread,total,broadcast
+401873125,2026-12-19T22:00Z,STATUS_SCHEDULED,SEA,PHI,0,0,Lincoln Financial Field,Philadelphia,PA,False,Mostly cloudy,37.0,SEA -11.5,40.5,Fox
+401873126,2026-12-20T01:20Z,STATUS_SCHEDULED,CHI,BUF,0,0,Highmark Stadium,Orchard Park,NY,False,Cloudy,31.0,BUF -3,56.5,CBS
+401873124,2026-12-18T01:15Z,STATUS_FINAL,SF,LAC,31,21,SoFi Stadium,Inglewood,CA,False,,,,,Prime Video
+401873133,2026-12-20T18:00Z,STATUS_SCHEDULED,MIA,GB,0,0,Lambeau Field,Green Bay,WI,False,Flurries,38.0,GB -13.5,42.5,Fox
+401873131,2026-12-20T18:00Z,STATUS_SCHEDULED,IND,TEN,0,0,Nissan Stadium,Nashville,TN,False,Sunny,55.0,IND -1.5,47.5,CBS
+401873130,2026-12-20T18:00Z,STATUS_SCHEDULED,CLE,NYG,0,0,MetLife Stadium,East Rutherford,NJ,False,Partly sunny,44.0,NYG -3,41.5,CBS
+401873128,2026-12-20T18:00Z,STATUS_SCHEDULED,BAL,PIT,0,0,Acrisure Stadium,Pittsburgh,PA,False,Cloudy,45.0,PIT -2.5,40.5,CBS
+401873134,2026-12-20T18:00Z,STATUS_SCHEDULED,NO,TB,0,0,Raymond James Stadium,Tampa,FL,False,Partly sunny,63.0,TB -6.5,42.5,Fox
+401873127,2026-12-20T18:00Z,STATUS_SCHEDULED,ATL,WSH,0,0,Northwest Stadium,Landover,MD,False,Mostly sunny,46.0,WSH -5.5,41.5,Fox
+401873129,2026-12-20T18:00Z,STATUS_SCHEDULED,CIN,CAR,0,0,Bank of America Stadium,Charlotte,NC,False,Sunny,51.0,CIN -3.5,55.5,Fox
+401873132,2026-12-20T18:00Z,STATUS_SCHEDULED,JAX,HOU,0,0,Reliant Stadium,Houston,TX,True,Cloudy,60.0,HOU -4.5,40.5,CBS
+401873135,2026-12-20T21:05Z,STATUS_SCHEDULED,NYJ,ARI,0,0,State Farm Stadium,Glendale,AZ,True,Sunny,72.0,NYJ -4.5,43.5,Fox
+401873137,2026-12-20T21:25Z,STATUS_SCHEDULED,DEN,LV,0,0,Allegiant Stadium,Las Vegas,NV,True,Mostly sunny,61.0,DEN -7,45.5,CBS
+401873136,2026-12-20T21:25Z,STATUS_SCHEDULED,DAL,LAR,0,0,SoFi Stadium,Inglewood,CA,False,Mostly sunny,70.0,LAR -3.5,51.5,CBS
+401873138,2026-12-21T01:20Z,STATUS_SCHEDULED,DET,MIN,0,0,U.S. Bank Stadium,Minneapolis,MN,True,Intermittent clouds,33.0,MIN -4.5,44.5,NBC
+401873139,2026-12-22T01:15Z,STATUS_SCHEDULED,NE,KC,0,0,Arrowhead Stadium,Kansas City,MO,False,Mostly cloudy,51.0,KC -10.5,37.5,"ESPN, ABC"
