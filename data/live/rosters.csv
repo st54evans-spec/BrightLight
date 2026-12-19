@@ -194,7 +194,7 @@ BAL,offense,John Simpson,4035479,G,74,29.0,7.0,Clemson,North Charleston,SC,Activ
 BAL,offense,Ronnie Stanley,2980153,OT,79,32.0,11.0,Notre Dame,Las Vegas,NV,Active,
 BAL,offense,Nick Vannett,2576399,TE,87,33.0,11.0,Ohio State,Westerville,OH,Active,
 BAL,offense,Carson Vinson,4769895,OT,76,25.0,2.0,Alabama A&M,Morrisville,NC,Active,
-BAL,offense,Devontez Walker,4696882,WR,81,25.0,3.0,North Carolina,Charlotte,NC,Active,Out
+BAL,offense,Devontez Walker,4696882,WR,81,25.0,3.0,North Carolina,Charlotte,NC,Active,Injured Reserve
 BAL,defense,Chidobe Awuzie,3052101,CB,3,31.0,10.0,Colorado,San Jose,CA,Active,
 BAL,defense,Teddye Buchanan,4698244,LB,40,24.0,2.0,California,San Francisco,CA,Active,
 BAL,defense,Ethan Burke,4908867,LB,97,23.0,0.0,Texas,Austin,TX,Active,
@@ -227,7 +227,7 @@ BAL,injuredReserveOrOut,Trey Hendrickson,3052743,LB,91,32.0,10.0,Florida Atlanti
 BAL,injuredReserveOrOut,Tyler Huntley,4035671,QB,5,28.0,7.0,Utah,Dania,FL,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Lamar Jackson,3916387,QB,8,29.0,9.0,Louisville,Pompano Beach,FL,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Bilhal Kone,5083656,CB,31,24.0,2.0,Western Michigan,Apple Valley,MN,Day-To-Day,Injured Reserve
-BAL,injuredReserveOrOut,Tyler Loop,4697745,PK,33,25.0,2.0,Arizona,Lucas,TX,Day-To-Day,Injured Reserve
+BAL,injuredReserveOrOut,Tyler Loop,4697745,PK,33,25.0,2.0,Arizona,Lucas,TX,Day-To-Day,
 BAL,injuredReserveOrOut,Danny Pinter,3915470,C,63,30.0,6.0,Ball State,South Bend,IN,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Jahquez Robinson,4433887,S,41,25.0,0.0,Auburn,Jacksonville,FL,Day-To-Day,Injured Reserve
 BAL,injuredReserveOrOut,Tavius Robinson,4690179,LB,95,27.0,4.0,Ole Miss,Guelph,ON,Day-To-Day,Injured Reserve
@@ -424,7 +424,7 @@ CHI,offense,Sam Roush,4685504,TE,87,23.0,0.0,Stanford,Nashville,TN,Active,
 CHI,offense,D'Andre Swift,4259545,RB,4,27.0,7.0,Georgia,Philadelphia,PA,Active,
 CHI,offense,Zavion Thomas,4869748,WR,13,22.0,0.0,LSU,Woodmere,LA,Active,
 CHI,offense,Joe Thuney,2577773,G,62,34.0,11.0,NC State,Centerville,OH,Active,
-CHI,offense,Ozzy Trapilo,4432595,OT,75,25.0,2.0,Boston College,Norwell,MA,Active,Out
+CHI,offense,Ozzy Trapilo,4432595,OT,75,25.0,2.0,Boston College,Norwell,MA,Active,Injured Reserve
 CHI,offense,Jahdae Walker,5160110,WR,9,24.0,2.0,Texas A&M,Cleveland,OH,Active,
 CHI,offense,Caleb Williams,4431611,QB,18,25.0,3.0,USC,Washington,DC,Active,
 CHI,offense,Darnell Wright,4426358,OT,58,25.0,4.0,Tennessee,Huntington,WV,Active,
@@ -915,7 +915,6 @@ GB,offense,Christian Watson,4248528,WR,9,27.0,5.0,North Dakota State,Tampa,FL,Ac
 GB,offense,John Williams,2312707,G,73,24.0,2.0,Cincinnati,San Jose,CA,Active,
 GB,offense,Savion Williams,4431487,WR,83,25.0,2.0,TCU,Marshall,TX,Active,
 GB,offense,Kevin Zeitler,14931,G,70,36.0,14.0,Wisconsin,Waukesha,WI,Active,
-GB,defense,Karl Brooks,4373423,DT,94,26.0,4.0,Bowling Green,Lansing,MI,Active,Out
 GB,defense,Javon Bullard,4688930,S,7,24.0,3.0,Georgia,Milledgeville,GA,Active,
 GB,defense,Anthony Campbell,4887255,DT,93,26.0,1.0,Miami,Bartow,FL,Active,
 GB,defense,Brandon Cisse,5076652,CB,2,21.0,0.0,South Carolina,Sumter,SC,Active,Out
@@ -945,6 +944,7 @@ GB,specialTeam,Daniel Whelan,4248789,P,19,27.0,4.0,UC Davis,Rancho Mirage,CA,Act
 GB,injuredReserveOrOut,Zach Bako-Bewele,4240435,OT,50,27.0,5.0,Wake Forest,Prairieville,LA,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Johnathan Baldwin II,4709980,S,37,23.0,1.0,UNLV,Houston,TX,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Warren Brinson,4429136,DT,91,24.0,2.0,Georgia,Savannah,GA,Day-To-Day,Injured Reserve
+GB,injuredReserveOrOut,Karl Brooks,4373423,DT,94,26.0,4.0,Bowling Green,Lansing,MI,Day-To-Day,Out
 GB,injuredReserveOrOut,Edgerrin Cooper,4430438,LB,56,25.0,3.0,Texas A&M,Covington,LA,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Javon Hargrave,2983055,DT,98,33.0,11.0,South Carolina State,Salisbury,NC,Day-To-Day,Injured Reserve
 GB,injuredReserveOrOut,Tucker Kraft,4572680,TE,85,26.0,4.0,South Dakota State,Timber Lake,SD,Day-To-Day,Injured Reserve
@@ -2521,7 +2521,7 @@ TEN,practiceSquad,Jamari Thrash,4428678,WR,,25.0,3.0,Louisville,LaGrange,GA,Prac
 TEN,practiceSquad,Joel Wilson,4362570,TE,83,26.0,1.0,Central Michigan,Petoskey,MI,Practice Squad,
 WSH,offense,Nick Allegretti,3115922,G,67,30.0,8.0,Illinois,Frankfort,IL,Active,
 WSH,offense,John Bates,4048228,TE,87,29.0,6.0,Boise State,Lebanon,OR,Active,
-WSH,offense,Dyami Brown,4361577,WR,6,27.0,6.0,North Carolina,Charlotte,NC,Active,Out
+WSH,offense,Dyami Brown,4361577,WR,6,27.0,6.0,North Carolina,Charlotte,NC,Active,Injured Reserve
 WSH,offense,Treylon Burks,4567156,WR,13,26.0,5.0,Arkansas,Warren,AR,Active,
 WSH,offense,Brandon Coleman,4685030,G,74,26.0,3.0,TCU,Denton,TX,Active,
 WSH,offense,Josh Conerly Jr.,4685326,OT,72,23.0,2.0,Oregon,Seattle,WA,Active,

@@ -1,5 +1,5 @@
 {
- "timestamp": "2026-12-19T21:14:12Z",
+ "timestamp": "2026-12-19T21:19:52Z",
  "status": "success",
  "season": {
   "year": 2026,
@@ -12,6 +12,622 @@
    "id": "22",
    "displayName": "Arizona Cardinals",
    "injuries": [
+    {
+     "id": "654060",
+     "longComment": "As Arizona emerged from its Week 14 bye, there was an expectation that Love would return to action in Week 15, but the tone from head coach Mike LaFleur became less optimistic as the week went on. Indeed, Love hasn't been cleared for game action and thus will set his sights on the team's next outing Sunday, Dec. 27, at New Orleans. Tyler Allgeier will continue to pace the Cardinals backfield this Sunday, with Bam Knight backing him up.",
+     "shortComment": "The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports.",
+     "status": "Injured Reserve",
+     "date": "2026-12-19T21:06Z",
+     "athlete": {
+      "firstName": "Jeremiyah",
+      "lastName": "Love",
+      "displayName": "Jeremiyah Love",
+      "shortName": "J. Love",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4870808/jeremiyah-love",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "stats",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4870808/jeremiyah-love",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808&section=stats",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "splits",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4870808/jeremiyah-love",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "gamelog",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4870808/jeremiyah-love",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "gamelog",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808&section=gamelog",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "news",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4870808/jeremiyah-love",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "news",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808&section=news",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "bio",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4870808/jeremiyah-love",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "bio",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808&section=bio",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "overview",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4870808/jeremiyah-love",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "overview",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4870808.png",
+       "alt": "Jeremiyah Love"
+      },
+      "position": {
+       "id": "9",
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB",
+       "leaf": true
+      },
+      "team": {
+       "id": "22",
+       "uid": "s:20~l:28~t:22",
+       "slug": "arizona-cardinals",
+       "name": "Cardinals",
+       "abbreviation": "ARI",
+       "displayName": "Arizona Cardinals",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-06-25T18:43Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ari.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:43Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard"
+         ],
+         "lastUpdated": "2024-06-25T18:44Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ari.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:43Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/grayscale.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "grayscale"
+         ],
+         "lastUpdated": "2026-03-31T12:54Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        }
+       ],
+       "links": [
+        {
+         "language": "en-US",
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/_/name/ari/arizona-cardinals",
+         "text": "Clubhouse",
+         "shortText": "Clubhouse",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "roster",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/roster/_/name/ari/arizona-cardinals",
+         "text": "Roster",
+         "shortText": "Roster",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "roster",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:22&section=roster",
+         "text": "Roster",
+         "shortText": "Roster",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "stats",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/stats/_/name/ari/arizona-cardinals",
+         "text": "Statistics",
+         "shortText": "Statistics",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "stats",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:22&section=stats",
+         "text": "Statistics",
+         "shortText": "Statistics",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "schedule",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/schedule/_/name/ari",
+         "text": "Schedule",
+         "shortText": "Schedule",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "schedule",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:22&section=scores",
+         "text": "Schedule",
+         "shortText": "Schedule",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "photos",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/photos/_/name/ari",
+         "text": "photos",
+         "shortText": "photos",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "tickets",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.vividseats.com/arizona-cardinals-tickets--sports-nfl-football/performer/40?wsUser=717",
+         "text": "Tickets",
+         "shortText": "Tickets",
+         "isExternal": true,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "draftpicks",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/draft/teams/_/name/ari/arizona-cardinals",
+         "text": "Draft Picks",
+         "shortText": "Draft Picks",
+         "isExternal": false,
+         "isPremium": true
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "transactions",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/transactions/_/name/ari",
+         "text": "Transactions",
+         "shortText": "Transactions",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "injuries",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/injuries/_/name/ari",
+         "text": "Injuries",
+         "shortText": "Injuries",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "depthchart",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/depth/_/name/ari",
+         "text": "Depth Chart",
+         "shortText": "Depth Chart",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "depthchart",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:22&section=depthchart",
+         "text": "Depth Chart",
+         "shortText": "Depth Chart",
+         "isExternal": false,
+         "isPremium": false
+        }
+       ]
+      },
+      "notes": {
+       "items": [
+        {
+         "id": "654060",
+         "type": "news",
+         "date": "2026-12-19T21:06Z",
+         "headline": "The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports.",
+         "text": "As Arizona emerged from its Week 14 bye, there was an expectation that Love would return to action in Week 15, but the tone from head coach Mike LaFleur became less optimistic as the week went on. Indeed, Love hasn't been cleared for game action and thus will set his sights on the team's next outing Sunday, Dec. 27, at New Orleans. Tyler Allgeier will continue to pace the Cardinals backfield this Sunday, with Bam Knight backing him up.",
+         "source": "RotoWire",
+         "injury": {
+          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/athletes/4870808/injuries/654060?lang=en&region=us"
+         }
+        }
+       ]
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR-R",
+       "abbreviation": "IR-R"
+      },
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Sprain",
+      "side": "Right",
+      "returnDate": "2026-12-20"
+     }
+    },
     {
      "id": "654026",
      "longComment": "Gaines has been out with an ankle injury since back in Week 7 versus the Broncos, but he'll finally be ready to suit up again in Week 15. It's not clear precisely where he now fits in on Arizona's offensive line, but he'll at least be a top depth option on the interior Sunday.",
@@ -4867,622 +5483,6 @@
       "location": "Torso",
       "detail": "Spasms",
       "side": "Not Specified",
-      "returnDate": "2026-12-20"
-     }
-    },
-    {
-     "id": "653903",
-     "longComment": "Love remains on injured reserve and would need to be activated before 4:00 p.m. ET on Saturday to play in Sunday's game. His chances looked good earlier this week, but Theo Mackie of The Arizona Republic believes the rookie's availability is \"less clear\" after coach Mike LaFleur expressed uncertainty and Love skipped his Friday media availability. If Love isn't activated this weekend, Tyler Allgeier and Bam Knight will handle Arizona's backfield work.",
-     "shortComment": "Love (ankle) is listed as questionable for Sunday's game against the Jets, according to Darren Urban of the Cardinals' official site.",
-     "status": "Injured Reserve",
-     "date": "2026-12-18T21:30Z",
-     "athlete": {
-      "firstName": "Jeremiyah",
-      "lastName": "Love",
-      "displayName": "Jeremiyah Love",
-      "shortName": "J. Love",
-      "links": [
-       {
-        "language": "en-US",
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4870808/jeremiyah-love",
-        "text": "Player Card",
-        "shortText": "Player Card",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "stats",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/stats/_/id/4870808/jeremiyah-love",
-        "text": "Stats",
-        "shortText": "Stats",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "stats",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808&section=stats",
-        "text": "Stats",
-        "shortText": "Stats",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "splits",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/splits/_/id/4870808/jeremiyah-love",
-        "text": "Splits",
-        "shortText": "Splits",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "gamelog",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4870808/jeremiyah-love",
-        "text": "Game Log",
-        "shortText": "Game Log",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "gamelog",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808&section=gamelog",
-        "text": "Game Log",
-        "shortText": "Game Log",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "news",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/news/_/id/4870808/jeremiyah-love",
-        "text": "News",
-        "shortText": "News",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "news",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808&section=news",
-        "text": "News",
-        "shortText": "News",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "bio",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/bio/_/id/4870808/jeremiyah-love",
-        "text": "Bio",
-        "shortText": "Bio",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "bio",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808&section=bio",
-        "text": "Bio",
-        "shortText": "Bio",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "overview",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4870808/jeremiyah-love",
-        "text": "Overview",
-        "shortText": "Overview",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "overview",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4870808",
-        "text": "Overview",
-        "shortText": "Overview",
-        "isExternal": false,
-        "isPremium": false
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4870808.png",
-       "alt": "Jeremiyah Love"
-      },
-      "position": {
-       "id": "9",
-       "name": "Running Back",
-       "displayName": "Running Back",
-       "abbreviation": "RB",
-       "leaf": true
-      },
-      "team": {
-       "id": "22",
-       "uid": "s:20~l:28~t:22",
-       "slug": "arizona-cardinals",
-       "name": "Cardinals",
-       "abbreviation": "ARI",
-       "displayName": "Arizona Cardinals",
-       "logos": [
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "default"
-         ],
-         "lastUpdated": "2024-06-25T18:43Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ari.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:43Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard"
-         ],
-         "lastUpdated": "2024-06-25T18:44Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ari.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:43Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/grayscale.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "grayscale"
-         ],
-         "lastUpdated": "2026-03-31T12:54Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/primary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/8fc7b962-95e1-3cb8-6a7d-b499de9ad546/logos/secondary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        }
-       ],
-       "links": [
-        {
-         "language": "en-US",
-         "rel": [
-          "clubhouse",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/_/name/ari/arizona-cardinals",
-         "text": "Clubhouse",
-         "shortText": "Clubhouse",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "roster",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/roster/_/name/ari/arizona-cardinals",
-         "text": "Roster",
-         "shortText": "Roster",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "roster",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:22&section=roster",
-         "text": "Roster",
-         "shortText": "Roster",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "stats",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/stats/_/name/ari/arizona-cardinals",
-         "text": "Statistics",
-         "shortText": "Statistics",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "stats",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:22&section=stats",
-         "text": "Statistics",
-         "shortText": "Statistics",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "schedule",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/schedule/_/name/ari",
-         "text": "Schedule",
-         "shortText": "Schedule",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "schedule",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:22&section=scores",
-         "text": "Schedule",
-         "shortText": "Schedule",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "photos",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/photos/_/name/ari",
-         "text": "photos",
-         "shortText": "photos",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "tickets",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.vividseats.com/arizona-cardinals-tickets--sports-nfl-football/performer/40?wsUser=717",
-         "text": "Tickets",
-         "shortText": "Tickets",
-         "isExternal": true,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "draftpicks",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/draft/teams/_/name/ari/arizona-cardinals",
-         "text": "Draft Picks",
-         "shortText": "Draft Picks",
-         "isExternal": false,
-         "isPremium": true
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "transactions",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/transactions/_/name/ari",
-         "text": "Transactions",
-         "shortText": "Transactions",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "injuries",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/injuries/_/name/ari",
-         "text": "Injuries",
-         "shortText": "Injuries",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "depthchart",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/depth/_/name/ari",
-         "text": "Depth Chart",
-         "shortText": "Depth Chart",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "depthchart",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:22&section=depthchart",
-         "text": "Depth Chart",
-         "shortText": "Depth Chart",
-         "isExternal": false,
-         "isPremium": false
-        }
-       ]
-      },
-      "notes": {
-       "items": [
-        {
-         "id": "654060",
-         "type": "news",
-         "date": "2026-12-19T21:06Z",
-         "headline": "The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports.",
-         "text": "As Arizona emerged from its Week 14 bye, there was an expectation that Love would return to action in Week 15, but the tone from head coach Mike LaFleur became less optimistic as the week went on. Indeed, Love hasn't been cleared for game action and thus will set his sights on the team's next outing Sunday, Dec. 27, at New Orleans. Tyler Allgeier will continue to pace the Cardinals backfield this Sunday, with Bam Knight backing him up.",
-         "source": "RotoWire",
-         "injury": {
-          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/athletes/4870808/injuries/654060?lang=en&region=us"
-         }
-        }
-       ]
-      },
-      "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
-      }
-     },
-     "source": {
-      "id": "1",
-      "description": "basic/manual",
-      "state": "basic"
-     },
-     "type": {
-      "id": "5",
-      "name": "INJURY_STATUS_IR",
-      "description": "Injured Reserve",
-      "abbreviation": "IR"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "IR-R",
-       "abbreviation": "IR-R"
-      },
-      "type": "Ankle",
-      "location": "Leg",
-      "detail": "Sprain",
-      "side": "Right",
       "returnDate": "2026-12-20"
      }
     },
@@ -15698,12 +15698,15 @@
       "notes": {
        "items": [
         {
-         "id": "-2100263",
+         "id": "654048",
          "type": "news",
-         "date": "2026-12-19T21:08Z",
-         "headline": "",
-         "text": "",
-         "source": "RotoWire"
+         "date": "2026-12-19T19:29Z",
+         "headline": "The Commanders are expected to activate Robinson (hamstring) from injured reserve, which will make him available to play Sunday against the Commanders, Ian Rapoport of NFL Network reports.",
+         "text": "Robinson is on the cusp from returning from a seven-game absence due to a hamstring injury and face the team that selected him in the third round of the 2022 NFL Draft. His return gives Atlanta another return option on kickoffs, and he should also reclaim his RB2 role behind Bijan Robinson.",
+         "source": "RotoWire",
+         "injury": {
+          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/athletes/4241474/injuries/654048?lang=en&region=us"
+         }
         }
        ]
       },
@@ -36327,17 +36330,6 @@
       "name": "INJURY_STATUS_IR",
       "description": "Injured Reserve",
       "abbreviation": "IR"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "IR-R",
-       "abbreviation": "IR-R"
-      },
-      "type": "Groin",
-      "location": "Groin",
-      "detail": "Not Specified",
-      "side": "Right",
-      "returnDate": "2026-12-20"
      }
     },
     {
@@ -78110,14 +78102,14 @@
      },
      "details": {
       "fantasyStatus": {
-       "description": "OUT",
-       "abbreviation": "OUT"
+       "description": "IR",
+       "abbreviation": "IR"
       },
       "type": "Foot",
       "location": "Leg",
       "detail": "Not Specified",
       "side": "Not Specified",
-      "returnDate": "2026-12-25"
+      "returnDate": "2027-01-16"
      }
     },
     {
@@ -78694,14 +78686,14 @@
       "notes": {
        "items": [
         {
-         "id": "653719",
+         "id": "-2100272",
          "type": "news",
-         "date": "2026-12-17T19:40Z",
-         "headline": "Large (abdomen) is listed as questionable for Saturday's game against the Bills.",
-         "text": "Large practiced without limitations Wednesday and Thursday after being listed as a full participant on Tuesday's injury report, but he would still need to be activated from injured reserve prior to Saturday's game to have a chance to suit up. The 24-year-old Iowa product has yet to make a regular-season NFL appearance, but Large would be joining a depleted TE room if given the green light, as Colston Loveland (knee) won't play Saturday, while Cole Kmet, Stephen Carlson and Nikola Kalinic are all on IR due to knee injuries.",
+         "date": "2026-12-19T21:12Z",
+         "headline": "questionable",
+         "text": "questionable",
          "source": "RotoWire",
          "injury": {
-          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/athletes/5150662/injuries/653719?lang=en&region=us"
+          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/athletes/5150662/injuries/-2100272?lang=en&region=us"
          }
         }
        ]
@@ -78726,8 +78718,8 @@
      },
      "details": {
       "fantasyStatus": {
-       "description": "IR-R",
-       "abbreviation": "IR-R"
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
       },
       "type": "Abdomen",
       "location": "Torso",
@@ -171940,10 +171932,10 @@
        ]
       },
       "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
       }
      },
      "source": {
@@ -460832,7 +460824,7 @@
       "location": "Groin",
       "detail": "Not Specified",
       "side": "Not Specified",
-      "returnDate": "2026-12-20"
+      "returnDate": "2026-12-27"
      }
     },
     {
